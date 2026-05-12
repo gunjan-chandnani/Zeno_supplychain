@@ -1,0 +1,709 @@
+{
+  "contractName": "test",
+  "abi": [
+    {
+      "payable": true,
+      "stateMutability": "payable",
+      "type": "fallback"
+    },
+    {
+      "constant": true,
+      "inputs": [],
+      "name": "getAddress",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "payable": false,
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "constant": true,
+      "inputs": [],
+      "name": "get",
+      "outputs": [
+        {
+          "internalType": "string",
+          "name": "",
+          "type": "string"
+        }
+      ],
+      "payable": false,
+      "stateMutability": "pure",
+      "type": "function"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.5.16+commit.9c3226ce\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"payable\":true,\"stateMutability\":\"payable\",\"type\":\"fallback\"},{\"constant\":true,\"inputs\":[],\"name\":\"get\",\"outputs\":[{\"internalType\":\"string\",\"name\":\"\",\"type\":\"string\"}],\"payable\":false,\"stateMutability\":\"pure\",\"type\":\"function\"},{\"constant\":true,\"inputs\":[],\"name\":\"getAddress\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"payable\":false,\"stateMutability\":\"view\",\"type\":\"function\"}],\"devdoc\":{\"methods\":{}},\"userdoc\":{\"methods\":{}}},\"settings\":{\"compilationTarget\":{\"project:/contracts/Test.sol\":\"test\"},\"evmVersion\":\"istanbul\",\"libraries\":{},\"optimizer\":{\"enabled\":false,\"runs\":200},\"remappings\":[]},\"sources\":{\"project:/contracts/Manufacturer.sol\":{\"keccak256\":\"0x3720b7fe0a52f7c5c2216bd06530f876cb3e1040cab75eacfd77bf8f5b940e52\",\"urls\":[\"bzz-raw://0533ccaab6b500db507038904c523b11fa05bd4bdbe109fb0337d3614fd884b9\",\"dweb:/ipfs/QmPi7dY1nMMB8udfsMfaUinjhVeipkCRXiSDC3nM499Pyv\"]},\"project:/contracts/Test.sol\":{\"keccak256\":\"0xe1c1fbf58aa94946ea8a8509ab98885aa6cee5f873f332bb9144659330ce72cf\",\"urls\":[\"bzz-raw://7e22467f84bfe268bb269a6fe4938b940d6dec5e8d771ae3d21aa6170bb14d60\",\"dweb:/ipfs/QmZFpu7qnJiHC6wP5MpznieGrcWXdzJskvLTEPgWApcLDt\"]}},\"version\":1}",
+  "bytecode": "0x608060405234801561001057600080fd5b5061018c806100206000396000f3fe6080604052600436106100295760003560e01c806338cc48311461002b5780636d4ce63c14610082575b005b34801561003757600080fd5b50610040610112565b604051808273ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200191505060405180910390f35b34801561008e57600080fd5b5061009761011a565b6040518080602001828103825283818151815260200191508051906020019080838360005b838110156100d75780820151818401526020810190506100bc565b50505050905090810190601f1680156101045780820380516001836020036101000a031916815260200191505b509250505060405180910390f35b600030905090565b60606040518060400160405280601f81526020017f426c6f636b636861696e20436f6e6e656374696f6e2073756363657366756c0081525090509056fea265627a7a723158203aded4d7daefbdb0d3a91984273bdb0efb5de433c3b6cbf4d0b117b7e3acbbce64736f6c63430005100032",
+  "deployedBytecode": "0x6080604052600436106100295760003560e01c806338cc48311461002b5780636d4ce63c14610082575b005b34801561003757600080fd5b50610040610112565b604051808273ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200191505060405180910390f35b34801561008e57600080fd5b5061009761011a565b6040518080602001828103825283818151815260200191508051906020019080838360005b838110156100d75780820151818401526020810190506100bc565b50505050905090810190601f1680156101045780820380516001836020036101000a031916815260200191505b509250505060405180910390f35b600030905090565b60606040518060400160405280601f81526020017f426c6f636b636861696e20436f6e6e656374696f6e2073756363657366756c0081525090509056fea265627a7a723158203aded4d7daefbdb0d3a91984273bdb0efb5de433c3b6cbf4d0b117b7e3acbbce64736f6c63430005100032",
+  "sourceMap": "86:261:8:-;;;;8:9:-1;5:2;;;30:1;27;20:12;5:2;86:261:8;;;;;;;",
+  "deployedSourceMap": "86:261:8:-;;;;;;;;;;;;;;;;;;;;;;;;142:89;;8:9:-1;5:2;;;30:1;27;20:12;5:2;142:89:8;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;237:108;;8:9:-1;5:2;;;30:1;27;20:12;5:2;237:108:8;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;23:1:-1;8:100;33:3;30:1;27:10;8:100;;;99:1;94:3;90:11;84:18;80:1;75:3;71:11;64:39;52:2;49:1;45:10;40:15;;8:100;;;12:14;237:108:8;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;142:89;186:7;219:4;204:20;;142:89;:::o;237:108::-;273:13;298:40;;;;;;;;;;;;;;;;;;;237:108;:::o",
+  "source": "// SPDX-License-Identifier: MIT\npragma solidity ^0.5.0;\nimport \"./Manufacturer.sol\";\n\ncontract test {\n\n    function() external payable{}\n\n    function getAddress()  public view returns (address){\n        return address(this);\n    }\n\n    function get() public pure returns (string memory) {\n        return \"Blockchain Connection succesful\";\n    }\n}\n\n// test.class_defaults.from = '0x535ec26742feD9Fe9Bd98D851F60B17e621ca68e'\n",
+  "sourcePath": "C:\\Users\\gunja\\ZENO\\backend\\blockchain\\contracts\\Test.sol",
+  "ast": {
+    "absolutePath": "project:/contracts/Test.sol",
+    "exportedSymbols": {
+      "test": [
+        881
+      ]
+    },
+    "id": 882,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 857,
+        "literals": [
+          "solidity",
+          "^",
+          "0.5",
+          ".0"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "32:23:8"
+      },
+      {
+        "absolutePath": "project:/contracts/Manufacturer.sol",
+        "file": "./Manufacturer.sol",
+        "id": 858,
+        "nodeType": "ImportDirective",
+        "scope": 882,
+        "sourceUnit": 574,
+        "src": "56:28:8",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "baseContracts": [],
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 881,
+        "linearizedBaseContracts": [
+          881
+        ],
+        "name": "test",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "body": {
+              "id": 861,
+              "nodeType": "Block",
+              "src": "134:2:8",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 862,
+            "implemented": true,
+            "kind": "fallback",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 859,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "115:2:8"
+            },
+            "returnParameters": {
+              "id": 860,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "134:0:8"
+            },
+            "scope": 881,
+            "src": "107:29:8",
+            "stateMutability": "payable",
+            "superFunction": null,
+            "visibility": "external"
+          },
+          {
+            "body": {
+              "id": 871,
+              "nodeType": "Block",
+              "src": "194:37:8",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "id": 868,
+                        "name": "this",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 1021,
+                        "src": "219:4:8",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_test_$881",
+                          "typeString": "contract test"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_contract$_test_$881",
+                          "typeString": "contract test"
+                        }
+                      ],
+                      "id": 867,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": true,
+                      "lValueRequested": false,
+                      "nodeType": "ElementaryTypeNameExpression",
+                      "src": "211:7:8",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_type$_t_address_$",
+                        "typeString": "type(address)"
+                      },
+                      "typeName": "address"
+                    },
+                    "id": 869,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "typeConversion",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "211:13:8",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address_payable",
+                      "typeString": "address payable"
+                    }
+                  },
+                  "functionReturnParameters": 866,
+                  "id": 870,
+                  "nodeType": "Return",
+                  "src": "204:20:8"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 872,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "getAddress",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 863,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "161:2:8"
+            },
+            "returnParameters": {
+              "id": 866,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 865,
+                  "name": "",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 872,
+                  "src": "186:7:8",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 864,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "186:7:8",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "185:9:8"
+            },
+            "scope": 881,
+            "src": "142:89:8",
+            "stateMutability": "view",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 879,
+              "nodeType": "Block",
+              "src": "288:57:8",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "hexValue": "426c6f636b636861696e20436f6e6e656374696f6e2073756363657366756c",
+                    "id": 877,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": true,
+                    "kind": "string",
+                    "lValueRequested": false,
+                    "nodeType": "Literal",
+                    "src": "305:33:8",
+                    "subdenomination": null,
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_stringliteral_60cf899d76971d521eabae47c63061d9433aa6103d4ea5a9e7891ef2a01380f2",
+                      "typeString": "literal_string \"Blockchain Connection succesful\""
+                    },
+                    "value": "Blockchain Connection succesful"
+                  },
+                  "functionReturnParameters": 876,
+                  "id": 878,
+                  "nodeType": "Return",
+                  "src": "298:40:8"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 880,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "get",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 873,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "249:2:8"
+            },
+            "returnParameters": {
+              "id": 876,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 875,
+                  "name": "",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 880,
+                  "src": "273:13:8",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 874,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "273:6:8",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "272:15:8"
+            },
+            "scope": 881,
+            "src": "237:108:8",
+            "stateMutability": "pure",
+            "superFunction": null,
+            "visibility": "public"
+          }
+        ],
+        "scope": 882,
+        "src": "86:261:8"
+      }
+    ],
+    "src": "32:392:8"
+  },
+  "legacyAST": {
+    "attributes": {
+      "absolutePath": "project:/contracts/Test.sol",
+      "exportedSymbols": {
+        "test": [
+          881
+        ]
+      }
+    },
+    "children": [
+      {
+        "attributes": {
+          "literals": [
+            "solidity",
+            "^",
+            "0.5",
+            ".0"
+          ]
+        },
+        "id": 857,
+        "name": "PragmaDirective",
+        "src": "32:23:8"
+      },
+      {
+        "attributes": {
+          "SourceUnit": 574,
+          "absolutePath": "project:/contracts/Manufacturer.sol",
+          "file": "./Manufacturer.sol",
+          "scope": 882,
+          "symbolAliases": [
+            null
+          ],
+          "unitAlias": ""
+        },
+        "id": 858,
+        "name": "ImportDirective",
+        "src": "56:28:8"
+      },
+      {
+        "attributes": {
+          "baseContracts": [
+            null
+          ],
+          "contractDependencies": [
+            null
+          ],
+          "contractKind": "contract",
+          "documentation": null,
+          "fullyImplemented": true,
+          "linearizedBaseContracts": [
+            881
+          ],
+          "name": "test",
+          "scope": 882
+        },
+        "children": [
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "fallback",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 881,
+              "stateMutability": "payable",
+              "superFunction": null,
+              "visibility": "external"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 859,
+                "name": "ParameterList",
+                "src": "115:2:8"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 860,
+                "name": "ParameterList",
+                "src": "134:0:8"
+              },
+              {
+                "attributes": {
+                  "statements": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 861,
+                "name": "Block",
+                "src": "134:2:8"
+              }
+            ],
+            "id": 862,
+            "name": "FunctionDefinition",
+            "src": "107:29:8"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "getAddress",
+              "scope": 881,
+              "stateMutability": "view",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 863,
+                "name": "ParameterList",
+                "src": "161:2:8"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "",
+                      "scope": 872,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "address",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "address",
+                          "stateMutability": "nonpayable",
+                          "type": "address"
+                        },
+                        "id": 864,
+                        "name": "ElementaryTypeName",
+                        "src": "186:7:8"
+                      }
+                    ],
+                    "id": 865,
+                    "name": "VariableDeclaration",
+                    "src": "186:7:8"
+                  }
+                ],
+                "id": 866,
+                "name": "ParameterList",
+                "src": "185:9:8"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "functionReturnParameters": 866
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "isStructConstructorCall": false,
+                          "lValueRequested": false,
+                          "names": [
+                            null
+                          ],
+                          "type": "address payable",
+                          "type_conversion": true
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": [
+                                {
+                                  "typeIdentifier": "t_contract$_test_$881",
+                                  "typeString": "contract test"
+                                }
+                              ],
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": true,
+                              "lValueRequested": false,
+                              "type": "type(address)",
+                              "value": "address"
+                            },
+                            "id": 867,
+                            "name": "ElementaryTypeNameExpression",
+                            "src": "211:7:8"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 1021,
+                              "type": "contract test",
+                              "value": "this"
+                            },
+                            "id": 868,
+                            "name": "Identifier",
+                            "src": "219:4:8"
+                          }
+                        ],
+                        "id": 869,
+                        "name": "FunctionCall",
+                        "src": "211:13:8"
+                      }
+                    ],
+                    "id": 870,
+                    "name": "Return",
+                    "src": "204:20:8"
+                  }
+                ],
+                "id": 871,
+                "name": "Block",
+                "src": "194:37:8"
+              }
+            ],
+            "id": 872,
+            "name": "FunctionDefinition",
+            "src": "142:89:8"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "get",
+              "scope": 881,
+              "stateMutability": "pure",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 873,
+                "name": "ParameterList",
+                "src": "249:2:8"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "",
+                      "scope": 880,
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "type": "string",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "string",
+                          "type": "string"
+                        },
+                        "id": 874,
+                        "name": "ElementaryTypeName",
+                        "src": "273:6:8"
+                      }
+                    ],
+                    "id": 875,
+                    "name": "VariableDeclaration",
+                    "src": "273:13:8"
+                  }
+                ],
+                "id": 876,
+                "name": "ParameterList",
+                "src": "272:15:8"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "functionReturnParameters": 876
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "hexvalue": "426c6f636b636861696e20436f6e6e656374696f6e2073756363657366756c",
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": true,
+                          "lValueRequested": false,
+                          "subdenomination": null,
+                          "token": "string",
+                          "type": "literal_string \"Blockchain Connection succesful\"",
+                          "value": "Blockchain Connection succesful"
+                        },
+                        "id": 877,
+                        "name": "Literal",
+                        "src": "305:33:8"
+                      }
+                    ],
+                    "id": 878,
+                    "name": "Return",
+                    "src": "298:40:8"
+                  }
+                ],
+                "id": 879,
+                "name": "Block",
+                "src": "288:57:8"
+              }
+            ],
+            "id": 880,
+            "name": "FunctionDefinition",
+            "src": "237:108:8"
+          }
+        ],
+        "id": 881,
+        "name": "ContractDefinition",
+        "src": "86:261:8"
+      }
+    ],
+    "id": 882,
+    "name": "SourceUnit",
+    "src": "32:392:8"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.5.16+commit.9c3226ce.Emscripten.clang"
+  },
+  "networks": {
+    "5777": {
+      "events": {},
+      "links": {},
+      "address": "0x648F86A1dAaE7370B22bAa52F8d7505810f10F71",
+      "transactionHash": "0x54a490c7cb7041858db1c51b501c46b3419daf6cd9276a0eed909abb53352cab"
+    }
+  },
+  "schemaVersion": "3.4.16",
+  "updatedAt": "2026-04-21T09:31:46.756Z",
+  "networkType": "ethereum",
+  "devdoc": {
+    "methods": {}
+  },
+  "userdoc": {
+    "methods": {}
+  }
+}

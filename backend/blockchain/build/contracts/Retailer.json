@@ -1,0 +1,2226 @@
+{
+  "contractName": "Retailer",
+  "abi": [
+    {
+      "inputs": [],
+      "payable": true,
+      "stateMutability": "payable",
+      "type": "constructor"
+    },
+    {
+      "payable": true,
+      "stateMutability": "payable",
+      "type": "fallback"
+    },
+    {
+      "constant": true,
+      "inputs": [],
+      "name": "getAddress",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "payable": false,
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "constant": false,
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_product",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_material",
+          "type": "string"
+        },
+        {
+          "internalType": "int256",
+          "name": "_capacity",
+          "type": "int256"
+        },
+        {
+          "internalType": "int256",
+          "name": "_price",
+          "type": "int256"
+        }
+      ],
+      "name": "createProduct",
+      "outputs": [],
+      "payable": false,
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "constant": true,
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_product",
+          "type": "string"
+        }
+      ],
+      "name": "getProduct",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "string",
+              "name": "material",
+              "type": "string"
+            },
+            {
+              "internalType": "int256",
+              "name": "capacity",
+              "type": "int256"
+            },
+            {
+              "internalType": "int256",
+              "name": "price",
+              "type": "int256"
+            }
+          ],
+          "internalType": "struct Retailer.Material[]",
+          "name": "",
+          "type": "tuple[]"
+        }
+      ],
+      "payable": false,
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.5.16+commit.9c3226ce\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"payable\":true,\"stateMutability\":\"payable\",\"type\":\"constructor\"},{\"payable\":true,\"stateMutability\":\"payable\",\"type\":\"fallback\"},{\"constant\":false,\"inputs\":[{\"internalType\":\"string\",\"name\":\"_product\",\"type\":\"string\"},{\"internalType\":\"string\",\"name\":\"_material\",\"type\":\"string\"},{\"internalType\":\"int256\",\"name\":\"_capacity\",\"type\":\"int256\"},{\"internalType\":\"int256\",\"name\":\"_price\",\"type\":\"int256\"}],\"name\":\"createProduct\",\"outputs\":[],\"payable\":false,\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"constant\":true,\"inputs\":[],\"name\":\"getAddress\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"payable\":false,\"stateMutability\":\"view\",\"type\":\"function\"},{\"constant\":true,\"inputs\":[{\"internalType\":\"string\",\"name\":\"_product\",\"type\":\"string\"}],\"name\":\"getProduct\",\"outputs\":[{\"components\":[{\"internalType\":\"string\",\"name\":\"material\",\"type\":\"string\"},{\"internalType\":\"int256\",\"name\":\"capacity\",\"type\":\"int256\"},{\"internalType\":\"int256\",\"name\":\"price\",\"type\":\"int256\"}],\"internalType\":\"struct Retailer.Material[]\",\"name\":\"\",\"type\":\"tuple[]\"}],\"payable\":false,\"stateMutability\":\"view\",\"type\":\"function\"}],\"devdoc\":{\"methods\":{}},\"userdoc\":{\"methods\":{}}},\"settings\":{\"compilationTarget\":{\"project:/contracts/Retailer.sol\":\"Retailer\"},\"evmVersion\":\"istanbul\",\"libraries\":{},\"optimizer\":{\"enabled\":false,\"runs\":200},\"remappings\":[]},\"sources\":{\"project:/contracts/Retailer.sol\":{\"keccak256\":\"0x23ec62bc4fbfb928ff3a47a128aab4ef2f1cdd4f9e7878513444e7b2d8b4fc45\",\"urls\":[\"bzz-raw://f9b59692649fb51189d5ca0b9fe14ff1eddbec24960b9a495acc96a69e45c488\",\"dweb:/ipfs/QmWsseBpzbfgfnjKMGptqy66iRn4ANN6RhKecYzkozvbNc\"]}},\"version\":1}",
+  "bytecode": "0x6080604052610811806100136000396000f3fe6080604052600436106100345760003560e01c806338cc48311461003657806368111cce14610061578063769bdf1b1461009e575b005b34801561004257600080fd5b5061004b6100c7565b6040516100589190610627565b60405180910390f35b34801561006d57600080fd5b50610088600480360361008391908101906103db565b6100cf565b6040516100959190610642565b60405180910390f35b3480156100aa57600080fd5b506100c560048036036100c0919081019061041c565b610202565b005b600030905090565b60606000826040516100e19190610610565b9081526020016040518091039020805480602002602001604051908101604052809291908181526020016000905b828210156101f75783829060005260206000209060030201604051806060016040529081600082018054600181600116156101000203166002900480601f0160208091040260200160405190810160405280929190818152602001828054600181600116156101000203166002900480156101cb5780601f106101a0576101008083540402835291602001916101cb565b820191906000526020600020905b8154815290600101906020018083116101ae57829003601f168201915b50505050508152602001600182015481526020016002820154815250508152602001906001019061010f565b505050509050919050565b61020a6102ac565b83816000018190525082816020018181525050818160400181815250506000856040516102379190610610565b90815260200160405180910390208190806001815401808255809150509060018203906000526020600020906003020160009091929091909150600082015181600001908051906020019061028d9291906102cd565b5060208201518160010155604082015181600201555050505050505050565b60405180606001604052806060815260200160008152602001600081525090565b828054600181600116156101000203166002900490600052602060002090601f016020900481019282601f1061030e57805160ff191683800117855561033c565b8280016001018555821561033c579182015b8281111561033b578251825591602001919060010190610320565b5b509050610349919061034d565b5090565b61036f91905b8082111561036b576000816000905550600101610353565b5090565b90565b600081359050610381816107b7565b92915050565b600082601f83011261039857600080fd5b81356103ab6103a682610691565b610664565b915080825260208301602083018583830111156103c757600080fd5b6103d2838284610764565b50505092915050565b6000602082840312156103ed57600080fd5b600082013567ffffffffffffffff81111561040757600080fd5b61041384828501610387565b91505092915050565b6000806000806080858703121561043257600080fd5b600085013567ffffffffffffffff81111561044c57600080fd5b61045887828801610387565b945050602085013567ffffffffffffffff81111561047557600080fd5b61048187828801610387565b935050604061049287828801610372565b92505060606104a387828801610372565b91505092959194509250565b60006104bb83836105c0565b905092915050565b6104cc81610728565b82525050565b60006104dd826106cd565b6104e781856106fb565b9350836020820285016104f9856106bd565b8060005b85811015610535578484038952815161051685826104af565b9450610521836106ee565b925060208a019950506001810190506104fd565b50829750879550505050505092915050565b6105508161073a565b82525050565b6000610561826106e3565b61056b818561071d565b935061057b818560208601610773565b80840191505092915050565b6000610592826106d8565b61059c818561070c565b93506105ac818560208601610773565b6105b5816107a6565b840191505092915050565b600060608301600083015184820360008601526105dd8282610587565b91505060208301516105f26020860182610547565b5060408301516106056040860182610547565b508091505092915050565b600061061c8284610556565b915081905092915050565b600060208201905061063c60008301846104c3565b92915050565b6000602082019050818103600083015261065c81846104d2565b905092915050565b6000604051905081810181811067ffffffffffffffff8211171561068757600080fd5b8060405250919050565b600067ffffffffffffffff8211156106a857600080fd5b601f19601f8301169050602081019050919050565b6000819050602082019050919050565b600081519050919050565b600081519050919050565b600081519050919050565b6000602082019050919050565b600082825260208201905092915050565b600082825260208201905092915050565b600081905092915050565b600061073382610744565b9050919050565b6000819050919050565b600073ffffffffffffffffffffffffffffffffffffffff82169050919050565b82818337600083830152505050565b60005b83811015610791578082015181840152602081019050610776565b838111156107a0576000848401525b50505050565b6000601f19601f8301169050919050565b6107c08161073a565b81146107cb57600080fd5b5056fea365627a7a72315820cd84cec4dc0bb658cfbf2498a7665e1d5639f4008b103a88608cc0d2945bffad6c6578706572696d656e74616cf564736f6c63430005100040",
+  "deployedBytecode": "0x6080604052600436106100345760003560e01c806338cc48311461003657806368111cce14610061578063769bdf1b1461009e575b005b34801561004257600080fd5b5061004b6100c7565b6040516100589190610627565b60405180910390f35b34801561006d57600080fd5b50610088600480360361008391908101906103db565b6100cf565b6040516100959190610642565b60405180910390f35b3480156100aa57600080fd5b506100c560048036036100c0919081019061041c565b610202565b005b600030905090565b60606000826040516100e19190610610565b9081526020016040518091039020805480602002602001604051908101604052809291908181526020016000905b828210156101f75783829060005260206000209060030201604051806060016040529081600082018054600181600116156101000203166002900480601f0160208091040260200160405190810160405280929190818152602001828054600181600116156101000203166002900480156101cb5780601f106101a0576101008083540402835291602001916101cb565b820191906000526020600020905b8154815290600101906020018083116101ae57829003601f168201915b50505050508152602001600182015481526020016002820154815250508152602001906001019061010f565b505050509050919050565b61020a6102ac565b83816000018190525082816020018181525050818160400181815250506000856040516102379190610610565b90815260200160405180910390208190806001815401808255809150509060018203906000526020600020906003020160009091929091909150600082015181600001908051906020019061028d9291906102cd565b5060208201518160010155604082015181600201555050505050505050565b60405180606001604052806060815260200160008152602001600081525090565b828054600181600116156101000203166002900490600052602060002090601f016020900481019282601f1061030e57805160ff191683800117855561033c565b8280016001018555821561033c579182015b8281111561033b578251825591602001919060010190610320565b5b509050610349919061034d565b5090565b61036f91905b8082111561036b576000816000905550600101610353565b5090565b90565b600081359050610381816107b7565b92915050565b600082601f83011261039857600080fd5b81356103ab6103a682610691565b610664565b915080825260208301602083018583830111156103c757600080fd5b6103d2838284610764565b50505092915050565b6000602082840312156103ed57600080fd5b600082013567ffffffffffffffff81111561040757600080fd5b61041384828501610387565b91505092915050565b6000806000806080858703121561043257600080fd5b600085013567ffffffffffffffff81111561044c57600080fd5b61045887828801610387565b945050602085013567ffffffffffffffff81111561047557600080fd5b61048187828801610387565b935050604061049287828801610372565b92505060606104a387828801610372565b91505092959194509250565b60006104bb83836105c0565b905092915050565b6104cc81610728565b82525050565b60006104dd826106cd565b6104e781856106fb565b9350836020820285016104f9856106bd565b8060005b85811015610535578484038952815161051685826104af565b9450610521836106ee565b925060208a019950506001810190506104fd565b50829750879550505050505092915050565b6105508161073a565b82525050565b6000610561826106e3565b61056b818561071d565b935061057b818560208601610773565b80840191505092915050565b6000610592826106d8565b61059c818561070c565b93506105ac818560208601610773565b6105b5816107a6565b840191505092915050565b600060608301600083015184820360008601526105dd8282610587565b91505060208301516105f26020860182610547565b5060408301516106056040860182610547565b508091505092915050565b600061061c8284610556565b915081905092915050565b600060208201905061063c60008301846104c3565b92915050565b6000602082019050818103600083015261065c81846104d2565b905092915050565b6000604051905081810181811067ffffffffffffffff8211171561068757600080fd5b8060405250919050565b600067ffffffffffffffff8211156106a857600080fd5b601f19601f8301169050602081019050919050565b6000819050602082019050919050565b600081519050919050565b600081519050919050565b600081519050919050565b6000602082019050919050565b600082825260208201905092915050565b600082825260208201905092915050565b600081905092915050565b600061073382610744565b9050919050565b6000819050919050565b600073ffffffffffffffffffffffffffffffffffffffff82169050919050565b82818337600083830152505050565b60005b83811015610791578082015181840152602081019050610776565b838111156107a0576000848401525b50505050565b6000601f19601f8301169050919050565b6107c08161073a565b81146107cb57600080fd5b5056fea365627a7a72315820cd84cec4dc0bb658cfbf2498a7665e1d5639f4008b103a88608cc0d2945bffad6c6578706572696d656e74616cf564736f6c63430005100040",
+  "sourceMap": "91:810:7:-;;;;;;;;;",
+  "deployedSourceMap": "91:810:7:-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;227:89;;8:9:-1;5:2;;;30:1;27;20:12;5:2;227:89:7;;;:::i;:::-;;;;;;;;;;;;;;;;773:123;;8:9:-1;5:2;;;30:1;27;20:12;5:2;773:123:7;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;503:264;;8:9:-1;5:2;;;30:1;27;20:12;5:2;503:264:7;;;;;;;;;;;;;;;;:::i;:::-;;227:89;271:7;304:4;289:20;;227:89;:::o;773:123::-;837:17;872:7;880:8;872:17;;;;;;;;;;;;;;;;;;;;865:24;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;773:123;;;:::o;503:264::-;618:17;;:::i;:::-;658:9;645:1;:10;;:22;;;;690:9;677:1;:10;;:22;;;;;719:6;709:1;:7;;:16;;;;;735:7;743:8;735:17;;;;;;;;;;;;;;;;;;;;758:1;735:25;;39:1:-1;33:3;27:10;23:18;57:10;52:3;45:23;79:10;72:17;;0:93;735:25:7;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;503:264;;;;;:::o;91:810::-;;;;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;:::o;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;:::o;5:128:-1:-;;84:6;71:20;62:29;;96:32;122:5;96:32;;;56:77;;;;;141:442;;243:3;236:4;228:6;224:17;220:27;210:2;;261:1;258;251:12;210:2;298:6;285:20;320:65;335:49;377:6;335:49;;;320:65;;;311:74;;405:6;398:5;391:21;441:4;433:6;429:17;474:4;467:5;463:16;509:3;500:6;495:3;491:16;488:25;485:2;;;526:1;523;516:12;485:2;536:41;570:6;565:3;560;536:41;;;203:380;;;;;;;;591:347;;705:2;693:9;684:7;680:23;676:32;673:2;;;721:1;718;711:12;673:2;784:1;773:9;769:17;756:31;807:18;799:6;796:30;793:2;;;839:1;836;829:12;793:2;859:63;914:7;905:6;894:9;890:22;859:63;;;849:73;;735:193;667:271;;;;;945:825;;;;;1118:3;1106:9;1097:7;1093:23;1089:33;1086:2;;;1135:1;1132;1125:12;1086:2;1198:1;1187:9;1183:17;1170:31;1221:18;1213:6;1210:30;1207:2;;;1253:1;1250;1243:12;1207:2;1273:63;1328:7;1319:6;1308:9;1304:22;1273:63;;;1263:73;;1149:193;1401:2;1390:9;1386:18;1373:32;1425:18;1417:6;1414:30;1411:2;;;1457:1;1454;1447:12;1411:2;1477:63;1532:7;1523:6;1512:9;1508:22;1477:63;;;1467:73;;1352:194;1577:2;1595:52;1639:7;1630:6;1619:9;1615:22;1595:52;;;1585:62;;1556:97;1684:2;1702:52;1746:7;1737:6;1726:9;1722:22;1702:52;;;1692:62;;1663:97;1080:690;;;;;;;;1778:241;;1921:92;2009:3;2001:6;1921:92;;;1907:106;;1900:119;;;;;2027:113;2110:24;2128:5;2110:24;;;2105:3;2098:37;2092:48;;;2212:1016;;2399:75;2468:5;2399:75;;;2487:107;2587:6;2582:3;2487:107;;;2480:114;;2617:3;2659:4;2651:6;2647:17;2642:3;2638:27;2686:77;2757:5;2686:77;;;2783:7;2811:1;2796:393;2821:6;2818:1;2815:13;2796:393;;;2883:9;2877:4;2873:20;2868:3;2861:33;2928:6;2922:13;2950:106;3051:4;3036:13;2950:106;;;2942:114;;3073:81;3147:6;3073:81;;;3063:91;;3177:4;3172:3;3168:14;3161:21;;2853:336;2843:1;2840;2836:9;2831:14;;2796:393;;;2800:14;3202:4;3195:11;;3219:3;3212:10;;2378:850;;;;;;;;;;3236:100;3307:23;3324:5;3307:23;;;3302:3;3295:36;3289:47;;;3343:360;;3473:39;3506:5;3473:39;;;3524:89;3606:6;3601:3;3524:89;;;3517:96;;3618:52;3663:6;3658:3;3651:4;3644:5;3640:16;3618:52;;;3691:6;3686:3;3682:16;3675:23;;3453:250;;;;;;3710:319;;3808:35;3837:5;3808:35;;;3855:61;3909:6;3904:3;3855:61;;;3848:68;;3921:52;3966:6;3961:3;3954:4;3947:5;3943:16;3921:52;;;3994:29;4016:6;3994:29;;;3989:3;3985:39;3978:46;;3788:241;;;;;;4095:712;;4232:4;4227:3;4223:14;4319:4;4312:5;4308:16;4302:23;4371:3;4365:4;4361:14;4354:4;4349:3;4345:14;4338:38;4391:69;4455:4;4441:12;4391:69;;;4383:77;;4252:220;4549:4;4542:5;4538:16;4532:23;4561:61;4616:4;4611:3;4607:14;4593:12;4561:61;;;4482:146;4702:4;4695:5;4691:16;4685:23;4714:61;4769:4;4764:3;4760:14;4746:12;4714:61;;;4638:143;4798:4;4791:11;;4205:602;;;;;;4814:266;;4960:95;5051:3;5042:6;4960:95;;;4953:102;;5072:3;5065:10;;4941:139;;;;;5087:213;;5205:2;5194:9;5190:18;5182:26;;5219:71;5287:1;5276:9;5272:17;5263:6;5219:71;;;5176:124;;;;;5307:445;;5517:2;5506:9;5502:18;5494:26;;5567:9;5561:4;5557:20;5553:1;5542:9;5538:17;5531:47;5592:150;5737:4;5728:6;5592:150;;;5584:158;;5488:264;;;;;5759:256;;5821:2;5815:9;5805:19;;5859:4;5851:6;5847:17;5958:6;5946:10;5943:22;5922:18;5910:10;5907:34;5904:62;5901:2;;;5979:1;5976;5969:12;5901:2;5999:10;5995:2;5988:22;5799:216;;;;;6022:322;;6166:18;6158:6;6155:30;6152:2;;;6198:1;6195;6188:12;6152:2;6265:4;6261:9;6254:4;6246:6;6242:17;6238:33;6230:41;;6329:4;6323;6319:15;6311:23;;6089:255;;;;6351:172;;6458:3;6450:11;;6496:4;6491:3;6487:14;6479:22;;6444:79;;;;6530:158;;6660:5;6654:12;6644:22;;6625:63;;;;6695:118;;6785:5;6779:12;6769:22;;6750:63;;;;6820:122;;6914:5;6908:12;6898:22;;6879:63;;;;6949:129;;7068:4;7063:3;7059:14;7051:22;;7045:33;;;;7086:199;;7237:6;7232:3;7225:19;7274:4;7269:3;7265:14;7250:29;;7218:67;;;;;7294:153;;7399:6;7394:3;7387:19;7436:4;7431:3;7427:14;7412:29;;7380:67;;;;;7456:145;;7592:3;7577:18;;7570:31;;;;;7609:91;;7671:24;7689:5;7671:24;;;7660:35;;7654:46;;;;7707:71;;7768:5;7757:16;;7751:27;;;;7785:121;;7858:42;7851:5;7847:54;7836:65;;7830:76;;;;7914:145;7995:6;7990:3;7985;7972:30;8051:1;8042:6;8037:3;8033:16;8026:27;7965:94;;;;8068:268;8133:1;8140:101;8154:6;8151:1;8148:13;8140:101;;;8230:1;8225:3;8221:11;8215:18;8211:1;8206:3;8202:11;8195:39;8176:2;8173:1;8169:10;8164:15;;8140:101;;;8256:6;8253:1;8250:13;8247:2;;;8321:1;8312:6;8307:3;8303:16;8296:27;8247:2;8117:219;;;;;8344:97;;8432:2;8428:7;8423:2;8416:5;8412:14;8408:28;8398:38;;8392:49;;;;8449:115;8517:23;8534:5;8517:23;;;8510:5;8507:34;8497:2;;8555:1;8552;8545:12;8497:2;8491:73;",
+  "source": "// SPDX-License-Identifier: MIT\npragma solidity ^0.5.0;\npragma experimental ABIEncoderV2;\n\ncontract Retailer{\n    \n    constructor() public payable{}\n    //ethers receive and sent section\n    function() external payable{}\n\n    function getAddress()  public view returns (address){\n        return address(this);\n    }\n\n\n    // Product Creation and Retrieval\n    \n    struct Material{\n        string material;\n        int capacity;\n        int price;\n    }\n    mapping(string => Material[]) product;\n\n    function createProduct(string memory _product, string memory _material, int _capacity, int _price) public{\n        Material memory m;\n        m.material = _material;\n        m.capacity = _capacity;\n        m.price = _price;\n        product[_product].push(m);\n    }\n\n    function getProduct(string memory _product) public view returns(Material[] memory){\n        return product[_product];\n    }\n\n\n\n}",
+  "sourcePath": "C:\\Users\\gunja\\ZENO\\backend\\blockchain\\contracts\\Retailer.sol",
+  "ast": {
+    "absolutePath": "project:/contracts/Retailer.sol",
+    "exportedSymbols": {
+      "Retailer": [
+        855
+      ]
+    },
+    "id": 856,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 770,
+        "literals": [
+          "solidity",
+          "^",
+          "0.5",
+          ".0"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "32:23:7"
+      },
+      {
+        "id": 771,
+        "literals": [
+          "experimental",
+          "ABIEncoderV2"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "56:33:7"
+      },
+      {
+        "baseContracts": [],
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 855,
+        "linearizedBaseContracts": [
+          855
+        ],
+        "name": "Retailer",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "body": {
+              "id": 774,
+              "nodeType": "Block",
+              "src": "147:2:7",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 775,
+            "implemented": true,
+            "kind": "constructor",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 772,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "130:2:7"
+            },
+            "returnParameters": {
+              "id": 773,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "147:0:7"
+            },
+            "scope": 855,
+            "src": "119:30:7",
+            "stateMutability": "payable",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 778,
+              "nodeType": "Block",
+              "src": "219:2:7",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 779,
+            "implemented": true,
+            "kind": "fallback",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 776,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "200:2:7"
+            },
+            "returnParameters": {
+              "id": 777,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "219:0:7"
+            },
+            "scope": 855,
+            "src": "192:29:7",
+            "stateMutability": "payable",
+            "superFunction": null,
+            "visibility": "external"
+          },
+          {
+            "body": {
+              "id": 788,
+              "nodeType": "Block",
+              "src": "279:37:7",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "id": 785,
+                        "name": "this",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 1007,
+                        "src": "304:4:7",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_Retailer_$855",
+                          "typeString": "contract Retailer"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_contract$_Retailer_$855",
+                          "typeString": "contract Retailer"
+                        }
+                      ],
+                      "id": 784,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": true,
+                      "lValueRequested": false,
+                      "nodeType": "ElementaryTypeNameExpression",
+                      "src": "296:7:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_type$_t_address_$",
+                        "typeString": "type(address)"
+                      },
+                      "typeName": "address"
+                    },
+                    "id": 786,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "typeConversion",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "296:13:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address_payable",
+                      "typeString": "address payable"
+                    }
+                  },
+                  "functionReturnParameters": 783,
+                  "id": 787,
+                  "nodeType": "Return",
+                  "src": "289:20:7"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 789,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "getAddress",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 780,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "246:2:7"
+            },
+            "returnParameters": {
+              "id": 783,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 782,
+                  "name": "",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 789,
+                  "src": "271:7:7",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 781,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "271:7:7",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "270:9:7"
+            },
+            "scope": 855,
+            "src": "227:89:7",
+            "stateMutability": "view",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "canonicalName": "Retailer.Material",
+            "id": 796,
+            "members": [
+              {
+                "constant": false,
+                "id": 791,
+                "name": "material",
+                "nodeType": "VariableDeclaration",
+                "scope": 796,
+                "src": "391:15:7",
+                "stateVariable": false,
+                "storageLocation": "default",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_string_storage_ptr",
+                  "typeString": "string"
+                },
+                "typeName": {
+                  "id": 790,
+                  "name": "string",
+                  "nodeType": "ElementaryTypeName",
+                  "src": "391:6:7",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_storage_ptr",
+                    "typeString": "string"
+                  }
+                },
+                "value": null,
+                "visibility": "internal"
+              },
+              {
+                "constant": false,
+                "id": 793,
+                "name": "capacity",
+                "nodeType": "VariableDeclaration",
+                "scope": 796,
+                "src": "416:12:7",
+                "stateVariable": false,
+                "storageLocation": "default",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_int256",
+                  "typeString": "int256"
+                },
+                "typeName": {
+                  "id": 792,
+                  "name": "int",
+                  "nodeType": "ElementaryTypeName",
+                  "src": "416:3:7",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_int256",
+                    "typeString": "int256"
+                  }
+                },
+                "value": null,
+                "visibility": "internal"
+              },
+              {
+                "constant": false,
+                "id": 795,
+                "name": "price",
+                "nodeType": "VariableDeclaration",
+                "scope": 796,
+                "src": "438:9:7",
+                "stateVariable": false,
+                "storageLocation": "default",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_int256",
+                  "typeString": "int256"
+                },
+                "typeName": {
+                  "id": 794,
+                  "name": "int",
+                  "nodeType": "ElementaryTypeName",
+                  "src": "438:3:7",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_int256",
+                    "typeString": "int256"
+                  }
+                },
+                "value": null,
+                "visibility": "internal"
+              }
+            ],
+            "name": "Material",
+            "nodeType": "StructDefinition",
+            "scope": 855,
+            "src": "366:88:7",
+            "visibility": "public"
+          },
+          {
+            "constant": false,
+            "id": 801,
+            "name": "product",
+            "nodeType": "VariableDeclaration",
+            "scope": 855,
+            "src": "459:37:7",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_mapping$_t_string_memory_$_t_array$_t_struct$_Material_$796_storage_$dyn_storage_$",
+              "typeString": "mapping(string => struct Retailer.Material[])"
+            },
+            "typeName": {
+              "id": 800,
+              "keyType": {
+                "id": 797,
+                "name": "string",
+                "nodeType": "ElementaryTypeName",
+                "src": "467:6:7",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_string_storage_ptr",
+                  "typeString": "string"
+                }
+              },
+              "nodeType": "Mapping",
+              "src": "459:29:7",
+              "typeDescriptions": {
+                "typeIdentifier": "t_mapping$_t_string_memory_$_t_array$_t_struct$_Material_$796_storage_$dyn_storage_$",
+                "typeString": "mapping(string => struct Retailer.Material[])"
+              },
+              "valueType": {
+                "baseType": {
+                  "contractScope": null,
+                  "id": 798,
+                  "name": "Material",
+                  "nodeType": "UserDefinedTypeName",
+                  "referencedDeclaration": 796,
+                  "src": "477:8:7",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_struct$_Material_$796_storage_ptr",
+                    "typeString": "struct Retailer.Material"
+                  }
+                },
+                "id": 799,
+                "length": null,
+                "nodeType": "ArrayTypeName",
+                "src": "477:10:7",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_array$_t_struct$_Material_$796_storage_$dyn_storage_ptr",
+                  "typeString": "struct Retailer.Material[]"
+                }
+              }
+            },
+            "value": null,
+            "visibility": "internal"
+          },
+          {
+            "body": {
+              "id": 840,
+              "nodeType": "Block",
+              "src": "608:159:7",
+              "statements": [
+                {
+                  "assignments": [
+                    813
+                  ],
+                  "declarations": [
+                    {
+                      "constant": false,
+                      "id": 813,
+                      "name": "m",
+                      "nodeType": "VariableDeclaration",
+                      "scope": 840,
+                      "src": "618:17:7",
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_Material_$796_memory_ptr",
+                        "typeString": "struct Retailer.Material"
+                      },
+                      "typeName": {
+                        "contractScope": null,
+                        "id": 812,
+                        "name": "Material",
+                        "nodeType": "UserDefinedTypeName",
+                        "referencedDeclaration": 796,
+                        "src": "618:8:7",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_struct$_Material_$796_storage_ptr",
+                          "typeString": "struct Retailer.Material"
+                        }
+                      },
+                      "value": null,
+                      "visibility": "internal"
+                    }
+                  ],
+                  "id": 814,
+                  "initialValue": null,
+                  "nodeType": "VariableDeclarationStatement",
+                  "src": "618:17:7"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 819,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 815,
+                        "name": "m",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 813,
+                        "src": "645:1:7",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_struct$_Material_$796_memory_ptr",
+                          "typeString": "struct Retailer.Material memory"
+                        }
+                      },
+                      "id": 817,
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "memberName": "material",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 791,
+                      "src": "645:10:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_string_memory",
+                        "typeString": "string memory"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "id": 818,
+                      "name": "_material",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 805,
+                      "src": "658:9:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_string_memory_ptr",
+                        "typeString": "string memory"
+                      }
+                    },
+                    "src": "645:22:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_memory",
+                      "typeString": "string memory"
+                    }
+                  },
+                  "id": 820,
+                  "nodeType": "ExpressionStatement",
+                  "src": "645:22:7"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 825,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 821,
+                        "name": "m",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 813,
+                        "src": "677:1:7",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_struct$_Material_$796_memory_ptr",
+                          "typeString": "struct Retailer.Material memory"
+                        }
+                      },
+                      "id": 823,
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "memberName": "capacity",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 793,
+                      "src": "677:10:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "id": 824,
+                      "name": "_capacity",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 807,
+                      "src": "690:9:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "src": "677:22:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "id": 826,
+                  "nodeType": "ExpressionStatement",
+                  "src": "677:22:7"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 831,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 827,
+                        "name": "m",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 813,
+                        "src": "709:1:7",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_struct$_Material_$796_memory_ptr",
+                          "typeString": "struct Retailer.Material memory"
+                        }
+                      },
+                      "id": 829,
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "memberName": "price",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": 795,
+                      "src": "709:7:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "id": 830,
+                      "name": "_price",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 809,
+                      "src": "719:6:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "src": "709:16:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "id": 832,
+                  "nodeType": "ExpressionStatement",
+                  "src": "709:16:7"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "id": 837,
+                        "name": "m",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 813,
+                        "src": "758:1:7",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_struct$_Material_$796_memory_ptr",
+                          "typeString": "struct Retailer.Material memory"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_struct$_Material_$796_memory_ptr",
+                          "typeString": "struct Retailer.Material memory"
+                        }
+                      ],
+                      "expression": {
+                        "argumentTypes": null,
+                        "baseExpression": {
+                          "argumentTypes": null,
+                          "id": 833,
+                          "name": "product",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 801,
+                          "src": "735:7:7",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_mapping$_t_string_memory_$_t_array$_t_struct$_Material_$796_storage_$dyn_storage_$",
+                            "typeString": "mapping(string memory => struct Retailer.Material storage ref[] storage ref)"
+                          }
+                        },
+                        "id": 835,
+                        "indexExpression": {
+                          "argumentTypes": null,
+                          "id": 834,
+                          "name": "_product",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 803,
+                          "src": "743:8:7",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_string_memory_ptr",
+                            "typeString": "string memory"
+                          }
+                        },
+                        "isConstant": false,
+                        "isLValue": true,
+                        "isPure": false,
+                        "lValueRequested": false,
+                        "nodeType": "IndexAccess",
+                        "src": "735:17:7",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_array$_t_struct$_Material_$796_storage_$dyn_storage",
+                          "typeString": "struct Retailer.Material storage ref[] storage ref"
+                        }
+                      },
+                      "id": 836,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "push",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": null,
+                      "src": "735:22:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_arraypush_nonpayable$_t_struct$_Material_$796_storage_$returns$_t_uint256_$",
+                        "typeString": "function (struct Retailer.Material storage ref) returns (uint256)"
+                      }
+                    },
+                    "id": 838,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "735:25:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_uint256",
+                      "typeString": "uint256"
+                    }
+                  },
+                  "id": 839,
+                  "nodeType": "ExpressionStatement",
+                  "src": "735:25:7"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 841,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "createProduct",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 810,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 803,
+                  "name": "_product",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 841,
+                  "src": "526:22:7",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 802,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "526:6:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 805,
+                  "name": "_material",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 841,
+                  "src": "550:23:7",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 804,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "550:6:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 807,
+                  "name": "_capacity",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 841,
+                  "src": "575:13:7",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_int256",
+                    "typeString": "int256"
+                  },
+                  "typeName": {
+                    "id": 806,
+                    "name": "int",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "575:3:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 809,
+                  "name": "_price",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 841,
+                  "src": "590:10:7",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_int256",
+                    "typeString": "int256"
+                  },
+                  "typeName": {
+                    "id": 808,
+                    "name": "int",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "590:3:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "525:76:7"
+            },
+            "returnParameters": {
+              "id": 811,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "608:0:7"
+            },
+            "scope": 855,
+            "src": "503:264:7",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 853,
+              "nodeType": "Block",
+              "src": "855:41:7",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "baseExpression": {
+                      "argumentTypes": null,
+                      "id": 849,
+                      "name": "product",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 801,
+                      "src": "872:7:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_mapping$_t_string_memory_$_t_array$_t_struct$_Material_$796_storage_$dyn_storage_$",
+                        "typeString": "mapping(string memory => struct Retailer.Material storage ref[] storage ref)"
+                      }
+                    },
+                    "id": 851,
+                    "indexExpression": {
+                      "argumentTypes": null,
+                      "id": 850,
+                      "name": "_product",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 843,
+                      "src": "880:8:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_string_memory_ptr",
+                        "typeString": "string memory"
+                      }
+                    },
+                    "isConstant": false,
+                    "isLValue": true,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "nodeType": "IndexAccess",
+                    "src": "872:17:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_Material_$796_storage_$dyn_storage",
+                      "typeString": "struct Retailer.Material storage ref[] storage ref"
+                    }
+                  },
+                  "functionReturnParameters": 848,
+                  "id": 852,
+                  "nodeType": "Return",
+                  "src": "865:24:7"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 854,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "getProduct",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 844,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 843,
+                  "name": "_product",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 854,
+                  "src": "793:22:7",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 842,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "793:6:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "792:24:7"
+            },
+            "returnParameters": {
+              "id": 848,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 847,
+                  "name": "",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 854,
+                  "src": "837:17:7",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_array$_t_struct$_Material_$796_memory_$dyn_memory_ptr",
+                    "typeString": "struct Retailer.Material[]"
+                  },
+                  "typeName": {
+                    "baseType": {
+                      "contractScope": null,
+                      "id": 845,
+                      "name": "Material",
+                      "nodeType": "UserDefinedTypeName",
+                      "referencedDeclaration": 796,
+                      "src": "837:8:7",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_struct$_Material_$796_storage_ptr",
+                        "typeString": "struct Retailer.Material"
+                      }
+                    },
+                    "id": 846,
+                    "length": null,
+                    "nodeType": "ArrayTypeName",
+                    "src": "837:10:7",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_array$_t_struct$_Material_$796_storage_$dyn_storage_ptr",
+                      "typeString": "struct Retailer.Material[]"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "836:19:7"
+            },
+            "scope": 855,
+            "src": "773:123:7",
+            "stateMutability": "view",
+            "superFunction": null,
+            "visibility": "public"
+          }
+        ],
+        "scope": 856,
+        "src": "91:810:7"
+      }
+    ],
+    "src": "32:869:7"
+  },
+  "legacyAST": {
+    "attributes": {
+      "absolutePath": "project:/contracts/Retailer.sol",
+      "exportedSymbols": {
+        "Retailer": [
+          855
+        ]
+      }
+    },
+    "children": [
+      {
+        "attributes": {
+          "literals": [
+            "solidity",
+            "^",
+            "0.5",
+            ".0"
+          ]
+        },
+        "id": 770,
+        "name": "PragmaDirective",
+        "src": "32:23:7"
+      },
+      {
+        "attributes": {
+          "literals": [
+            "experimental",
+            "ABIEncoderV2"
+          ]
+        },
+        "id": 771,
+        "name": "PragmaDirective",
+        "src": "56:33:7"
+      },
+      {
+        "attributes": {
+          "baseContracts": [
+            null
+          ],
+          "contractDependencies": [
+            null
+          ],
+          "contractKind": "contract",
+          "documentation": null,
+          "fullyImplemented": true,
+          "linearizedBaseContracts": [
+            855
+          ],
+          "name": "Retailer",
+          "scope": 856
+        },
+        "children": [
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": true,
+              "kind": "constructor",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 855,
+              "stateMutability": "payable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 772,
+                "name": "ParameterList",
+                "src": "130:2:7"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 773,
+                "name": "ParameterList",
+                "src": "147:0:7"
+              },
+              {
+                "attributes": {
+                  "statements": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 774,
+                "name": "Block",
+                "src": "147:2:7"
+              }
+            ],
+            "id": 775,
+            "name": "FunctionDefinition",
+            "src": "119:30:7"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "fallback",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 855,
+              "stateMutability": "payable",
+              "superFunction": null,
+              "visibility": "external"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 776,
+                "name": "ParameterList",
+                "src": "200:2:7"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 777,
+                "name": "ParameterList",
+                "src": "219:0:7"
+              },
+              {
+                "attributes": {
+                  "statements": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 778,
+                "name": "Block",
+                "src": "219:2:7"
+              }
+            ],
+            "id": 779,
+            "name": "FunctionDefinition",
+            "src": "192:29:7"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "getAddress",
+              "scope": 855,
+              "stateMutability": "view",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 780,
+                "name": "ParameterList",
+                "src": "246:2:7"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "",
+                      "scope": 789,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "address",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "address",
+                          "stateMutability": "nonpayable",
+                          "type": "address"
+                        },
+                        "id": 781,
+                        "name": "ElementaryTypeName",
+                        "src": "271:7:7"
+                      }
+                    ],
+                    "id": 782,
+                    "name": "VariableDeclaration",
+                    "src": "271:7:7"
+                  }
+                ],
+                "id": 783,
+                "name": "ParameterList",
+                "src": "270:9:7"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "functionReturnParameters": 783
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "isStructConstructorCall": false,
+                          "lValueRequested": false,
+                          "names": [
+                            null
+                          ],
+                          "type": "address payable",
+                          "type_conversion": true
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": [
+                                {
+                                  "typeIdentifier": "t_contract$_Retailer_$855",
+                                  "typeString": "contract Retailer"
+                                }
+                              ],
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": true,
+                              "lValueRequested": false,
+                              "type": "type(address)",
+                              "value": "address"
+                            },
+                            "id": 784,
+                            "name": "ElementaryTypeNameExpression",
+                            "src": "296:7:7"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 1007,
+                              "type": "contract Retailer",
+                              "value": "this"
+                            },
+                            "id": 785,
+                            "name": "Identifier",
+                            "src": "304:4:7"
+                          }
+                        ],
+                        "id": 786,
+                        "name": "FunctionCall",
+                        "src": "296:13:7"
+                      }
+                    ],
+                    "id": 787,
+                    "name": "Return",
+                    "src": "289:20:7"
+                  }
+                ],
+                "id": 788,
+                "name": "Block",
+                "src": "279:37:7"
+              }
+            ],
+            "id": 789,
+            "name": "FunctionDefinition",
+            "src": "227:89:7"
+          },
+          {
+            "attributes": {
+              "canonicalName": "Retailer.Material",
+              "name": "Material",
+              "scope": 855,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "constant": false,
+                  "name": "material",
+                  "scope": 796,
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "type": "string",
+                  "value": null,
+                  "visibility": "internal"
+                },
+                "children": [
+                  {
+                    "attributes": {
+                      "name": "string",
+                      "type": "string"
+                    },
+                    "id": 790,
+                    "name": "ElementaryTypeName",
+                    "src": "391:6:7"
+                  }
+                ],
+                "id": 791,
+                "name": "VariableDeclaration",
+                "src": "391:15:7"
+              },
+              {
+                "attributes": {
+                  "constant": false,
+                  "name": "capacity",
+                  "scope": 796,
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "type": "int256",
+                  "value": null,
+                  "visibility": "internal"
+                },
+                "children": [
+                  {
+                    "attributes": {
+                      "name": "int",
+                      "type": "int256"
+                    },
+                    "id": 792,
+                    "name": "ElementaryTypeName",
+                    "src": "416:3:7"
+                  }
+                ],
+                "id": 793,
+                "name": "VariableDeclaration",
+                "src": "416:12:7"
+              },
+              {
+                "attributes": {
+                  "constant": false,
+                  "name": "price",
+                  "scope": 796,
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "type": "int256",
+                  "value": null,
+                  "visibility": "internal"
+                },
+                "children": [
+                  {
+                    "attributes": {
+                      "name": "int",
+                      "type": "int256"
+                    },
+                    "id": 794,
+                    "name": "ElementaryTypeName",
+                    "src": "438:3:7"
+                  }
+                ],
+                "id": 795,
+                "name": "VariableDeclaration",
+                "src": "438:9:7"
+              }
+            ],
+            "id": 796,
+            "name": "StructDefinition",
+            "src": "366:88:7"
+          },
+          {
+            "attributes": {
+              "constant": false,
+              "name": "product",
+              "scope": 855,
+              "stateVariable": true,
+              "storageLocation": "default",
+              "type": "mapping(string => struct Retailer.Material[])",
+              "value": null,
+              "visibility": "internal"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "type": "mapping(string => struct Retailer.Material[])"
+                },
+                "children": [
+                  {
+                    "attributes": {
+                      "name": "string",
+                      "type": "string"
+                    },
+                    "id": 797,
+                    "name": "ElementaryTypeName",
+                    "src": "467:6:7"
+                  },
+                  {
+                    "attributes": {
+                      "length": null,
+                      "type": "struct Retailer.Material[]"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "contractScope": null,
+                          "name": "Material",
+                          "referencedDeclaration": 796,
+                          "type": "struct Retailer.Material"
+                        },
+                        "id": 798,
+                        "name": "UserDefinedTypeName",
+                        "src": "477:8:7"
+                      }
+                    ],
+                    "id": 799,
+                    "name": "ArrayTypeName",
+                    "src": "477:10:7"
+                  }
+                ],
+                "id": 800,
+                "name": "Mapping",
+                "src": "459:29:7"
+              }
+            ],
+            "id": 801,
+            "name": "VariableDeclaration",
+            "src": "459:37:7"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "createProduct",
+              "scope": 855,
+              "stateMutability": "nonpayable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_product",
+                      "scope": 841,
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "type": "string",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "string",
+                          "type": "string"
+                        },
+                        "id": 802,
+                        "name": "ElementaryTypeName",
+                        "src": "526:6:7"
+                      }
+                    ],
+                    "id": 803,
+                    "name": "VariableDeclaration",
+                    "src": "526:22:7"
+                  },
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_material",
+                      "scope": 841,
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "type": "string",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "string",
+                          "type": "string"
+                        },
+                        "id": 804,
+                        "name": "ElementaryTypeName",
+                        "src": "550:6:7"
+                      }
+                    ],
+                    "id": 805,
+                    "name": "VariableDeclaration",
+                    "src": "550:23:7"
+                  },
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_capacity",
+                      "scope": 841,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "int256",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "int",
+                          "type": "int256"
+                        },
+                        "id": 806,
+                        "name": "ElementaryTypeName",
+                        "src": "575:3:7"
+                      }
+                    ],
+                    "id": 807,
+                    "name": "VariableDeclaration",
+                    "src": "575:13:7"
+                  },
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_price",
+                      "scope": 841,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "int256",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "int",
+                          "type": "int256"
+                        },
+                        "id": 808,
+                        "name": "ElementaryTypeName",
+                        "src": "590:3:7"
+                      }
+                    ],
+                    "id": 809,
+                    "name": "VariableDeclaration",
+                    "src": "590:10:7"
+                  }
+                ],
+                "id": 810,
+                "name": "ParameterList",
+                "src": "525:76:7"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 811,
+                "name": "ParameterList",
+                "src": "608:0:7"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "assignments": [
+                        813
+                      ],
+                      "initialValue": null
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "constant": false,
+                          "name": "m",
+                          "scope": 840,
+                          "stateVariable": false,
+                          "storageLocation": "memory",
+                          "type": "struct Retailer.Material",
+                          "value": null,
+                          "visibility": "internal"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "contractScope": null,
+                              "name": "Material",
+                              "referencedDeclaration": 796,
+                              "type": "struct Retailer.Material"
+                            },
+                            "id": 812,
+                            "name": "UserDefinedTypeName",
+                            "src": "618:8:7"
+                          }
+                        ],
+                        "id": 813,
+                        "name": "VariableDeclaration",
+                        "src": "618:17:7"
+                      }
+                    ],
+                    "id": 814,
+                    "name": "VariableDeclarationStatement",
+                    "src": "618:17:7"
+                  },
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "operator": "=",
+                          "type": "string memory"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "isConstant": false,
+                              "isLValue": true,
+                              "isPure": false,
+                              "lValueRequested": true,
+                              "member_name": "material",
+                              "referencedDeclaration": 791,
+                              "type": "string memory"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 813,
+                                  "type": "struct Retailer.Material memory",
+                                  "value": "m"
+                                },
+                                "id": 815,
+                                "name": "Identifier",
+                                "src": "645:1:7"
+                              }
+                            ],
+                            "id": 817,
+                            "name": "MemberAccess",
+                            "src": "645:10:7"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 805,
+                              "type": "string memory",
+                              "value": "_material"
+                            },
+                            "id": 818,
+                            "name": "Identifier",
+                            "src": "658:9:7"
+                          }
+                        ],
+                        "id": 819,
+                        "name": "Assignment",
+                        "src": "645:22:7"
+                      }
+                    ],
+                    "id": 820,
+                    "name": "ExpressionStatement",
+                    "src": "645:22:7"
+                  },
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "operator": "=",
+                          "type": "int256"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "isConstant": false,
+                              "isLValue": true,
+                              "isPure": false,
+                              "lValueRequested": true,
+                              "member_name": "capacity",
+                              "referencedDeclaration": 793,
+                              "type": "int256"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 813,
+                                  "type": "struct Retailer.Material memory",
+                                  "value": "m"
+                                },
+                                "id": 821,
+                                "name": "Identifier",
+                                "src": "677:1:7"
+                              }
+                            ],
+                            "id": 823,
+                            "name": "MemberAccess",
+                            "src": "677:10:7"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 807,
+                              "type": "int256",
+                              "value": "_capacity"
+                            },
+                            "id": 824,
+                            "name": "Identifier",
+                            "src": "690:9:7"
+                          }
+                        ],
+                        "id": 825,
+                        "name": "Assignment",
+                        "src": "677:22:7"
+                      }
+                    ],
+                    "id": 826,
+                    "name": "ExpressionStatement",
+                    "src": "677:22:7"
+                  },
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "operator": "=",
+                          "type": "int256"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "isConstant": false,
+                              "isLValue": true,
+                              "isPure": false,
+                              "lValueRequested": true,
+                              "member_name": "price",
+                              "referencedDeclaration": 795,
+                              "type": "int256"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 813,
+                                  "type": "struct Retailer.Material memory",
+                                  "value": "m"
+                                },
+                                "id": 827,
+                                "name": "Identifier",
+                                "src": "709:1:7"
+                              }
+                            ],
+                            "id": 829,
+                            "name": "MemberAccess",
+                            "src": "709:7:7"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 809,
+                              "type": "int256",
+                              "value": "_price"
+                            },
+                            "id": 830,
+                            "name": "Identifier",
+                            "src": "719:6:7"
+                          }
+                        ],
+                        "id": 831,
+                        "name": "Assignment",
+                        "src": "709:16:7"
+                      }
+                    ],
+                    "id": 832,
+                    "name": "ExpressionStatement",
+                    "src": "709:16:7"
+                  },
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "isStructConstructorCall": false,
+                          "lValueRequested": false,
+                          "names": [
+                            null
+                          ],
+                          "type": "uint256",
+                          "type_conversion": false
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": [
+                                {
+                                  "typeIdentifier": "t_struct$_Material_$796_memory_ptr",
+                                  "typeString": "struct Retailer.Material memory"
+                                }
+                              ],
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": false,
+                              "lValueRequested": false,
+                              "member_name": "push",
+                              "referencedDeclaration": null,
+                              "type": "function (struct Retailer.Material storage ref) returns (uint256)"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "isConstant": false,
+                                  "isLValue": true,
+                                  "isPure": false,
+                                  "lValueRequested": false,
+                                  "type": "struct Retailer.Material storage ref[] storage ref"
+                                },
+                                "children": [
+                                  {
+                                    "attributes": {
+                                      "argumentTypes": null,
+                                      "overloadedDeclarations": [
+                                        null
+                                      ],
+                                      "referencedDeclaration": 801,
+                                      "type": "mapping(string memory => struct Retailer.Material storage ref[] storage ref)",
+                                      "value": "product"
+                                    },
+                                    "id": 833,
+                                    "name": "Identifier",
+                                    "src": "735:7:7"
+                                  },
+                                  {
+                                    "attributes": {
+                                      "argumentTypes": null,
+                                      "overloadedDeclarations": [
+                                        null
+                                      ],
+                                      "referencedDeclaration": 803,
+                                      "type": "string memory",
+                                      "value": "_product"
+                                    },
+                                    "id": 834,
+                                    "name": "Identifier",
+                                    "src": "743:8:7"
+                                  }
+                                ],
+                                "id": 835,
+                                "name": "IndexAccess",
+                                "src": "735:17:7"
+                              }
+                            ],
+                            "id": 836,
+                            "name": "MemberAccess",
+                            "src": "735:22:7"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 813,
+                              "type": "struct Retailer.Material memory",
+                              "value": "m"
+                            },
+                            "id": 837,
+                            "name": "Identifier",
+                            "src": "758:1:7"
+                          }
+                        ],
+                        "id": 838,
+                        "name": "FunctionCall",
+                        "src": "735:25:7"
+                      }
+                    ],
+                    "id": 839,
+                    "name": "ExpressionStatement",
+                    "src": "735:25:7"
+                  }
+                ],
+                "id": 840,
+                "name": "Block",
+                "src": "608:159:7"
+              }
+            ],
+            "id": 841,
+            "name": "FunctionDefinition",
+            "src": "503:264:7"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "getProduct",
+              "scope": 855,
+              "stateMutability": "view",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_product",
+                      "scope": 854,
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "type": "string",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "string",
+                          "type": "string"
+                        },
+                        "id": 842,
+                        "name": "ElementaryTypeName",
+                        "src": "793:6:7"
+                      }
+                    ],
+                    "id": 843,
+                    "name": "VariableDeclaration",
+                    "src": "793:22:7"
+                  }
+                ],
+                "id": 844,
+                "name": "ParameterList",
+                "src": "792:24:7"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "",
+                      "scope": 854,
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "type": "struct Retailer.Material[]",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "length": null,
+                          "type": "struct Retailer.Material[]"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "contractScope": null,
+                              "name": "Material",
+                              "referencedDeclaration": 796,
+                              "type": "struct Retailer.Material"
+                            },
+                            "id": 845,
+                            "name": "UserDefinedTypeName",
+                            "src": "837:8:7"
+                          }
+                        ],
+                        "id": 846,
+                        "name": "ArrayTypeName",
+                        "src": "837:10:7"
+                      }
+                    ],
+                    "id": 847,
+                    "name": "VariableDeclaration",
+                    "src": "837:17:7"
+                  }
+                ],
+                "id": 848,
+                "name": "ParameterList",
+                "src": "836:19:7"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "functionReturnParameters": 848
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": true,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "type": "struct Retailer.Material storage ref[] storage ref"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 801,
+                              "type": "mapping(string memory => struct Retailer.Material storage ref[] storage ref)",
+                              "value": "product"
+                            },
+                            "id": 849,
+                            "name": "Identifier",
+                            "src": "872:7:7"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 843,
+                              "type": "string memory",
+                              "value": "_product"
+                            },
+                            "id": 850,
+                            "name": "Identifier",
+                            "src": "880:8:7"
+                          }
+                        ],
+                        "id": 851,
+                        "name": "IndexAccess",
+                        "src": "872:17:7"
+                      }
+                    ],
+                    "id": 852,
+                    "name": "Return",
+                    "src": "865:24:7"
+                  }
+                ],
+                "id": 853,
+                "name": "Block",
+                "src": "855:41:7"
+              }
+            ],
+            "id": 854,
+            "name": "FunctionDefinition",
+            "src": "773:123:7"
+          }
+        ],
+        "id": 855,
+        "name": "ContractDefinition",
+        "src": "91:810:7"
+      }
+    ],
+    "id": 856,
+    "name": "SourceUnit",
+    "src": "32:869:7"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.5.16+commit.9c3226ce.Emscripten.clang"
+  },
+  "networks": {
+    "5777": {
+      "events": {},
+      "links": {},
+      "address": "0xDFf5A62650F45Ad58b6abf171187E952029852A5",
+      "transactionHash": "0xd02299612e524bbef56f8694e1027f47403fdb691f044cf8d9b13da3e90a151b"
+    }
+  },
+  "schemaVersion": "3.4.16",
+  "updatedAt": "2026-04-21T09:31:48.884Z",
+  "networkType": "ethereum",
+  "devdoc": {
+    "methods": {}
+  },
+  "userdoc": {
+    "methods": {}
+  }
+}

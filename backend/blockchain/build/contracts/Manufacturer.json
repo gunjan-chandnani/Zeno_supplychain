@@ -1,0 +1,1859 @@
+{
+  "contractName": "Manufacturer",
+  "abi": [
+    {
+      "inputs": [],
+      "payable": true,
+      "stateMutability": "payable",
+      "type": "constructor"
+    },
+    {
+      "payable": true,
+      "stateMutability": "payable",
+      "type": "fallback"
+    },
+    {
+      "constant": true,
+      "inputs": [],
+      "name": "getAddress",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "payable": false,
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "constant": false,
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_material",
+          "type": "string"
+        },
+        {
+          "internalType": "int256",
+          "name": "_capacity",
+          "type": "int256"
+        }
+      ],
+      "name": "produce",
+      "outputs": [],
+      "payable": false,
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "constant": false,
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_material",
+          "type": "string"
+        },
+        {
+          "internalType": "int256",
+          "name": "_capacity",
+          "type": "int256"
+        }
+      ],
+      "name": "sell",
+      "outputs": [],
+      "payable": false,
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "constant": true,
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_material",
+          "type": "string"
+        }
+      ],
+      "name": "available",
+      "outputs": [
+        {
+          "internalType": "int256",
+          "name": "",
+          "type": "int256"
+        }
+      ],
+      "payable": false,
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.5.16+commit.9c3226ce\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"payable\":true,\"stateMutability\":\"payable\",\"type\":\"constructor\"},{\"payable\":true,\"stateMutability\":\"payable\",\"type\":\"fallback\"},{\"constant\":true,\"inputs\":[{\"internalType\":\"string\",\"name\":\"_material\",\"type\":\"string\"}],\"name\":\"available\",\"outputs\":[{\"internalType\":\"int256\",\"name\":\"\",\"type\":\"int256\"}],\"payable\":false,\"stateMutability\":\"view\",\"type\":\"function\"},{\"constant\":true,\"inputs\":[],\"name\":\"getAddress\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"payable\":false,\"stateMutability\":\"view\",\"type\":\"function\"},{\"constant\":false,\"inputs\":[{\"internalType\":\"string\",\"name\":\"_material\",\"type\":\"string\"},{\"internalType\":\"int256\",\"name\":\"_capacity\",\"type\":\"int256\"}],\"name\":\"produce\",\"outputs\":[],\"payable\":false,\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"constant\":false,\"inputs\":[{\"internalType\":\"string\",\"name\":\"_material\",\"type\":\"string\"},{\"internalType\":\"int256\",\"name\":\"_capacity\",\"type\":\"int256\"}],\"name\":\"sell\",\"outputs\":[],\"payable\":false,\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"methods\":{}},\"userdoc\":{\"methods\":{}}},\"settings\":{\"compilationTarget\":{\"project:/contracts/Manufacturer.sol\":\"Manufacturer\"},\"evmVersion\":\"istanbul\",\"libraries\":{},\"optimizer\":{\"enabled\":false,\"runs\":200},\"remappings\":[]},\"sources\":{\"project:/contracts/Manufacturer.sol\":{\"keccak256\":\"0x3720b7fe0a52f7c5c2216bd06530f876cb3e1040cab75eacfd77bf8f5b940e52\",\"urls\":[\"bzz-raw://0533ccaab6b500db507038904c523b11fa05bd4bdbe109fb0337d3614fd884b9\",\"dweb:/ipfs/QmPi7dY1nMMB8udfsMfaUinjhVeipkCRXiSDC3nM499Pyv\"]}},\"version\":1}",
+  "bytecode": "0x6080604052600060015561047d806100186000396000f3fe60806040526004361061003f5760003560e01c806338cc483114610041578063a3a017e11461006c578063aeb8ce9b14610095578063bf043c9f146100d2575b005b34801561004d57600080fd5b506100566100fb565b6040516100639190610300565b60405180910390f35b34801561007857600080fd5b50610093600480360361008e9190810190610246565b610103565b005b3480156100a157600080fd5b506100bc60048036036100b79190810190610205565b610133565b6040516100c9919061031b565b60405180910390f35b3480156100de57600080fd5b506100f960048036036100f49190810190610246565b61015a565b005b600030905090565b8060008360405161011491906102e9565b9081526020016040518091039020600082825403925050819055505050565b6000808260405161014491906102e9565b9081526020016040518091039020549050919050565b8060008360405161016b91906102e9565b9081526020016040518091039020600082825401925050819055506001600081548092919060010191905055505050565b6000813590506101ab81610423565b92915050565b600082601f8301126101c257600080fd5b81356101d56101d082610363565b610336565b915080825260208301602083018583830111156101f157600080fd5b6101fc8382846103e1565b50505092915050565b60006020828403121561021757600080fd5b600082013567ffffffffffffffff81111561023157600080fd5b61023d848285016101b1565b91505092915050565b6000806040838503121561025957600080fd5b600083013567ffffffffffffffff81111561027357600080fd5b61027f858286016101b1565b92505060206102908582860161019c565b9150509250929050565b6102a3816103a5565b82525050565b6102b2816103b7565b82525050565b60006102c38261038f565b6102cd818561039a565b93506102dd8185602086016103f0565b80840191505092915050565b60006102f582846102b8565b915081905092915050565b6000602082019050610315600083018461029a565b92915050565b600060208201905061033060008301846102a9565b92915050565b6000604051905081810181811067ffffffffffffffff8211171561035957600080fd5b8060405250919050565b600067ffffffffffffffff82111561037a57600080fd5b601f19601f8301169050602081019050919050565b600081519050919050565b600081905092915050565b60006103b0826103c1565b9050919050565b6000819050919050565b600073ffffffffffffffffffffffffffffffffffffffff82169050919050565b82818337600083830152505050565b60005b8381101561040e5780820151818401526020810190506103f3565b8381111561041d576000848401525b50505050565b61042c816103b7565b811461043757600080fd5b5056fea365627a7a72315820eecb2180bed730b66b9417769d04294dc8ad8f62f4ae7bd4030628898b05044a6c6578706572696d656e74616cf564736f6c63430005100040",
+  "deployedBytecode": "0x60806040526004361061003f5760003560e01c806338cc483114610041578063a3a017e11461006c578063aeb8ce9b14610095578063bf043c9f146100d2575b005b34801561004d57600080fd5b506100566100fb565b6040516100639190610300565b60405180910390f35b34801561007857600080fd5b50610093600480360361008e9190810190610246565b610103565b005b3480156100a157600080fd5b506100bc60048036036100b79190810190610205565b610133565b6040516100c9919061031b565b60405180910390f35b3480156100de57600080fd5b506100f960048036036100f49190810190610246565b61015a565b005b600030905090565b8060008360405161011491906102e9565b9081526020016040518091039020600082825403925050819055505050565b6000808260405161014491906102e9565b9081526020016040518091039020549050919050565b8060008360405161016b91906102e9565b9081526020016040518091039020600082825401925050819055506001600081548092919060010191905055505050565b6000813590506101ab81610423565b92915050565b600082601f8301126101c257600080fd5b81356101d56101d082610363565b610336565b915080825260208301602083018583830111156101f157600080fd5b6101fc8382846103e1565b50505092915050565b60006020828403121561021757600080fd5b600082013567ffffffffffffffff81111561023157600080fd5b61023d848285016101b1565b91505092915050565b6000806040838503121561025957600080fd5b600083013567ffffffffffffffff81111561027357600080fd5b61027f858286016101b1565b92505060206102908582860161019c565b9150509250929050565b6102a3816103a5565b82525050565b6102b2816103b7565b82525050565b60006102c38261038f565b6102cd818561039a565b93506102dd8185602086016103f0565b80840191505092915050565b60006102f582846102b8565b915081905092915050565b6000602082019050610315600083018461029a565b92915050565b600060208201905061033060008301846102a9565b92915050565b6000604051905081810181811067ffffffffffffffff8211171561035957600080fd5b8060405250919050565b600067ffffffffffffffff82111561037a57600080fd5b601f19601f8301169050602081019050919050565b600081519050919050565b600081905092915050565b60006103b0826103c1565b9050919050565b6000819050919050565b600073ffffffffffffffffffffffffffffffffffffffff82169050919050565b82818337600083830152505050565b60005b8381101561040e5780820151818401526020810190506103f3565b8381111561041d576000848401525b50505050565b61042c816103b7565b811461043757600080fd5b5056fea365627a7a72315820eecb2180bed730b66b9417769d04294dc8ad8f62f4ae7bd4030628898b05044a6c6578706572696d656e74616cf564736f6c63430005100040",
+  "sourceMap": "91:839:4:-;;;367:1;356:12;;91:839;;;;;;",
+  "deployedSourceMap": "91:839:4:-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;227:89;;8:9:-1;5:2;;;30:1;27;20:12;5:2;227:89:4;;;:::i;:::-;;;;;;;;;;;;;;;;635:110;;8:9:-1;5:2;;;30:1;27;20:12;5:2;635:110:4;;;;;;;;;;;;;;;;:::i;:::-;;808:112;;8:9:-1;5:2;;;30:1;27;20:12;5:2;808:112:4;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;447:130;;8:9:-1;5:2;;;30:1;27;20:12;5:2;447:130:4;;;;;;;;;;;;;;;;:::i;:::-;;227:89;271:7;304:4;289:20;;227:89;:::o;635:110::-;729:9;706:8;715:9;706:19;;;;;;;;;;;;;;;;;;;;;:32;;;;;;;;;;;635:110;;:::o;808:112::-;873:3;894:8;903:9;894:19;;;;;;;;;;;;;;;;;;;;;887:26;;808:112;;;:::o;447:130::-;545:9;520:8;529:9;520:19;;;;;;;;;;;;;;;;;;;;;:34;;;;;;;;;;;564:4;;:6;;;;;;;;;;;;;447:130;;:::o;5:128:-1:-;;84:6;71:20;62:29;;96:32;122:5;96:32;;;56:77;;;;;141:442;;243:3;236:4;228:6;224:17;220:27;210:2;;261:1;258;251:12;210:2;298:6;285:20;320:65;335:49;377:6;335:49;;;320:65;;;311:74;;405:6;398:5;391:21;441:4;433:6;429:17;474:4;467:5;463:16;509:3;500:6;495:3;491:16;488:25;485:2;;;526:1;523;516:12;485:2;536:41;570:6;565:3;560;536:41;;;203:380;;;;;;;;591:347;;705:2;693:9;684:7;680:23;676:32;673:2;;;721:1;718;711:12;673:2;784:1;773:9;769:17;756:31;807:18;799:6;796:30;793:2;;;839:1;836;829:12;793:2;859:63;914:7;905:6;894:9;890:22;859:63;;;849:73;;735:193;667:271;;;;;945:470;;;1075:2;1063:9;1054:7;1050:23;1046:32;1043:2;;;1091:1;1088;1081:12;1043:2;1154:1;1143:9;1139:17;1126:31;1177:18;1169:6;1166:30;1163:2;;;1209:1;1206;1199:12;1163:2;1229:63;1284:7;1275:6;1264:9;1260:22;1229:63;;;1219:73;;1105:193;1329:2;1347:52;1391:7;1382:6;1371:9;1367:22;1347:52;;;1337:62;;1308:97;1037:378;;;;;;1422:113;1505:24;1523:5;1505:24;;;1500:3;1493:37;1487:48;;;1542:110;1623:23;1640:5;1623:23;;;1618:3;1611:36;1605:47;;;1659:360;;1789:39;1822:5;1789:39;;;1840:89;1922:6;1917:3;1840:89;;;1833:96;;1934:52;1979:6;1974:3;1967:4;1960:5;1956:16;1934:52;;;2007:6;2002:3;1998:16;1991:23;;1769:250;;;;;;2026:266;;2172:95;2263:3;2254:6;2172:95;;;2165:102;;2284:3;2277:10;;2153:139;;;;;2299:213;;2417:2;2406:9;2402:18;2394:26;;2431:71;2499:1;2488:9;2484:17;2475:6;2431:71;;;2388:124;;;;;2519:209;;2635:2;2624:9;2620:18;2612:26;;2649:69;2715:1;2704:9;2700:17;2691:6;2649:69;;;2606:122;;;;;2735:256;;2797:2;2791:9;2781:19;;2835:4;2827:6;2823:17;2934:6;2922:10;2919:22;2898:18;2886:10;2883:34;2880:62;2877:2;;;2955:1;2952;2945:12;2877:2;2975:10;2971:2;2964:22;2775:216;;;;;2998:322;;3142:18;3134:6;3131:30;3128:2;;;3174:1;3171;3164:12;3128:2;3241:4;3237:9;3230:4;3222:6;3218:17;3214:33;3206:41;;3305:4;3299;3295:15;3287:23;;3065:255;;;;3327:122;;3421:5;3415:12;3405:22;;3386:63;;;;3457:145;;3593:3;3578:18;;3571:31;;;;;3610:91;;3672:24;3690:5;3672:24;;;3661:35;;3655:46;;;;3708:71;;3769:5;3758:16;;3752:27;;;;3786:121;;3859:42;3852:5;3848:54;3837:65;;3831:76;;;;3915:145;3996:6;3991:3;3986;3973:30;4052:1;4043:6;4038:3;4034:16;4027:27;3966:94;;;;4069:268;4134:1;4141:101;4155:6;4152:1;4149:13;4141:101;;;4231:1;4226:3;4222:11;4216:18;4212:1;4207:3;4203:11;4196:39;4177:2;4174:1;4170:10;4165:15;;4141:101;;;4257:6;4254:1;4251:13;4248:2;;;4322:1;4313:6;4308:3;4304:16;4297:27;4248:2;4118:219;;;;;4345:115;4413:23;4430:5;4413:23;;;4406:5;4403:34;4393:2;;4451:1;4448;4441:12;4393:2;4387:73;",
+  "source": "// SPDX-License-Identifier: MIT\npragma solidity ^0.5.0;\npragma experimental ABIEncoderV2;\n\ncontract Manufacturer{\n\n    constructor() public payable{}\n    //ethers receive and sent section\n    function() external payable{}\n\n    function getAddress()  public view returns (address){\n        return address(this);\n    }\n\n    mapping(string=>int)material;\n    int SIZE = 0;\n\n    // General method to call : when manufacturer produces raw material\n    function produce(string memory _material, int _capacity) public{\n        material[_material] +=   _capacity;\n        SIZE++;\n    }\n\n    // General method to call : to consume material\n    function sell(string memory _material, int _capacity) public {\n        material[_material] -= _capacity;\n    }\n\n    // General method to call : to check available stock\n    function available(string memory _material) public view returns (int){\n        return material[_material];\n    }\n\n      \n} \n\n",
+  "sourcePath": "C:\\Users\\gunja\\ZENO\\backend\\blockchain\\contracts\\Manufacturer.sol",
+  "ast": {
+    "absolutePath": "project:/contracts/Manufacturer.sol",
+    "exportedSymbols": {
+      "Manufacturer": [
+        573
+      ]
+    },
+    "id": 574,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 503,
+        "literals": [
+          "solidity",
+          "^",
+          "0.5",
+          ".0"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "32:23:4"
+      },
+      {
+        "id": 504,
+        "literals": [
+          "experimental",
+          "ABIEncoderV2"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "56:33:4"
+      },
+      {
+        "baseContracts": [],
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 573,
+        "linearizedBaseContracts": [
+          573
+        ],
+        "name": "Manufacturer",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "body": {
+              "id": 507,
+              "nodeType": "Block",
+              "src": "147:2:4",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 508,
+            "implemented": true,
+            "kind": "constructor",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 505,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "130:2:4"
+            },
+            "returnParameters": {
+              "id": 506,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "147:0:4"
+            },
+            "scope": 573,
+            "src": "119:30:4",
+            "stateMutability": "payable",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 511,
+              "nodeType": "Block",
+              "src": "219:2:4",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 512,
+            "implemented": true,
+            "kind": "fallback",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 509,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "200:2:4"
+            },
+            "returnParameters": {
+              "id": 510,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "219:0:4"
+            },
+            "scope": 573,
+            "src": "192:29:4",
+            "stateMutability": "payable",
+            "superFunction": null,
+            "visibility": "external"
+          },
+          {
+            "body": {
+              "id": 521,
+              "nodeType": "Block",
+              "src": "279:37:4",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "id": 518,
+                        "name": "this",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 1003,
+                        "src": "304:4:4",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_contract$_Manufacturer_$573",
+                          "typeString": "contract Manufacturer"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_contract$_Manufacturer_$573",
+                          "typeString": "contract Manufacturer"
+                        }
+                      ],
+                      "id": 517,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": true,
+                      "lValueRequested": false,
+                      "nodeType": "ElementaryTypeNameExpression",
+                      "src": "296:7:4",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_type$_t_address_$",
+                        "typeString": "type(address)"
+                      },
+                      "typeName": "address"
+                    },
+                    "id": 519,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "typeConversion",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "296:13:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address_payable",
+                      "typeString": "address payable"
+                    }
+                  },
+                  "functionReturnParameters": 516,
+                  "id": 520,
+                  "nodeType": "Return",
+                  "src": "289:20:4"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 522,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "getAddress",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 513,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "246:2:4"
+            },
+            "returnParameters": {
+              "id": 516,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 515,
+                  "name": "",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 522,
+                  "src": "271:7:4",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 514,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "271:7:4",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "270:9:4"
+            },
+            "scope": 573,
+            "src": "227:89:4",
+            "stateMutability": "view",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "constant": false,
+            "id": 526,
+            "name": "material",
+            "nodeType": "VariableDeclaration",
+            "scope": 573,
+            "src": "322:28:4",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_mapping$_t_string_memory_$_t_int256_$",
+              "typeString": "mapping(string => int256)"
+            },
+            "typeName": {
+              "id": 525,
+              "keyType": {
+                "id": 523,
+                "name": "string",
+                "nodeType": "ElementaryTypeName",
+                "src": "330:6:4",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_string_storage_ptr",
+                  "typeString": "string"
+                }
+              },
+              "nodeType": "Mapping",
+              "src": "322:20:4",
+              "typeDescriptions": {
+                "typeIdentifier": "t_mapping$_t_string_memory_$_t_int256_$",
+                "typeString": "mapping(string => int256)"
+              },
+              "valueType": {
+                "id": 524,
+                "name": "int",
+                "nodeType": "ElementaryTypeName",
+                "src": "338:3:4",
+                "typeDescriptions": {
+                  "typeIdentifier": "t_int256",
+                  "typeString": "int256"
+                }
+              }
+            },
+            "value": null,
+            "visibility": "internal"
+          },
+          {
+            "constant": false,
+            "id": 529,
+            "name": "SIZE",
+            "nodeType": "VariableDeclaration",
+            "scope": 573,
+            "src": "356:12:4",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_int256",
+              "typeString": "int256"
+            },
+            "typeName": {
+              "id": 527,
+              "name": "int",
+              "nodeType": "ElementaryTypeName",
+              "src": "356:3:4",
+              "typeDescriptions": {
+                "typeIdentifier": "t_int256",
+                "typeString": "int256"
+              }
+            },
+            "value": {
+              "argumentTypes": null,
+              "hexValue": "30",
+              "id": 528,
+              "isConstant": false,
+              "isLValue": false,
+              "isPure": true,
+              "kind": "number",
+              "lValueRequested": false,
+              "nodeType": "Literal",
+              "src": "367:1:4",
+              "subdenomination": null,
+              "typeDescriptions": {
+                "typeIdentifier": "t_rational_0_by_1",
+                "typeString": "int_const 0"
+              },
+              "value": "0"
+            },
+            "visibility": "internal"
+          },
+          {
+            "body": {
+              "id": 545,
+              "nodeType": "Block",
+              "src": "510:67:4",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 540,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "baseExpression": {
+                        "argumentTypes": null,
+                        "id": 536,
+                        "name": "material",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 526,
+                        "src": "520:8:4",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_mapping$_t_string_memory_$_t_int256_$",
+                          "typeString": "mapping(string memory => int256)"
+                        }
+                      },
+                      "id": 538,
+                      "indexExpression": {
+                        "argumentTypes": null,
+                        "id": 537,
+                        "name": "_material",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 531,
+                        "src": "529:9:4",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_string_memory_ptr",
+                          "typeString": "string memory"
+                        }
+                      },
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "nodeType": "IndexAccess",
+                      "src": "520:19:4",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "+=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "id": 539,
+                      "name": "_capacity",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 533,
+                      "src": "545:9:4",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "src": "520:34:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "id": 541,
+                  "nodeType": "ExpressionStatement",
+                  "src": "520:34:4"
+                },
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 543,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "nodeType": "UnaryOperation",
+                    "operator": "++",
+                    "prefix": false,
+                    "src": "564:6:4",
+                    "subExpression": {
+                      "argumentTypes": null,
+                      "id": 542,
+                      "name": "SIZE",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 529,
+                      "src": "564:4:4",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "id": 544,
+                  "nodeType": "ExpressionStatement",
+                  "src": "564:6:4"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 546,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "produce",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 534,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 531,
+                  "name": "_material",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 546,
+                  "src": "464:23:4",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 530,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "464:6:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 533,
+                  "name": "_capacity",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 546,
+                  "src": "489:13:4",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_int256",
+                    "typeString": "int256"
+                  },
+                  "typeName": {
+                    "id": 532,
+                    "name": "int",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "489:3:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "463:40:4"
+            },
+            "returnParameters": {
+              "id": 535,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "510:0:4"
+            },
+            "scope": 573,
+            "src": "447:130:4",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 559,
+              "nodeType": "Block",
+              "src": "696:49:4",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 557,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "baseExpression": {
+                        "argumentTypes": null,
+                        "id": 553,
+                        "name": "material",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 526,
+                        "src": "706:8:4",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_mapping$_t_string_memory_$_t_int256_$",
+                          "typeString": "mapping(string memory => int256)"
+                        }
+                      },
+                      "id": 555,
+                      "indexExpression": {
+                        "argumentTypes": null,
+                        "id": 554,
+                        "name": "_material",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 548,
+                        "src": "715:9:4",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_string_memory_ptr",
+                          "typeString": "string memory"
+                        }
+                      },
+                      "isConstant": false,
+                      "isLValue": true,
+                      "isPure": false,
+                      "lValueRequested": true,
+                      "nodeType": "IndexAccess",
+                      "src": "706:19:4",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "-=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "id": 556,
+                      "name": "_capacity",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 550,
+                      "src": "729:9:4",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_int256",
+                        "typeString": "int256"
+                      }
+                    },
+                    "src": "706:32:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "id": 558,
+                  "nodeType": "ExpressionStatement",
+                  "src": "706:32:4"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 560,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "sell",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 551,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 548,
+                  "name": "_material",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 560,
+                  "src": "649:23:4",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 547,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "649:6:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                },
+                {
+                  "constant": false,
+                  "id": 550,
+                  "name": "_capacity",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 560,
+                  "src": "674:13:4",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_int256",
+                    "typeString": "int256"
+                  },
+                  "typeName": {
+                    "id": 549,
+                    "name": "int",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "674:3:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "648:40:4"
+            },
+            "returnParameters": {
+              "id": 552,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "696:0:4"
+            },
+            "scope": 573,
+            "src": "635:110:4",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 571,
+              "nodeType": "Block",
+              "src": "877:43:4",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "baseExpression": {
+                      "argumentTypes": null,
+                      "id": 567,
+                      "name": "material",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 526,
+                      "src": "894:8:4",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_mapping$_t_string_memory_$_t_int256_$",
+                        "typeString": "mapping(string memory => int256)"
+                      }
+                    },
+                    "id": 569,
+                    "indexExpression": {
+                      "argumentTypes": null,
+                      "id": 568,
+                      "name": "_material",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 562,
+                      "src": "903:9:4",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_string_memory_ptr",
+                        "typeString": "string memory"
+                      }
+                    },
+                    "isConstant": false,
+                    "isLValue": true,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "nodeType": "IndexAccess",
+                    "src": "894:19:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "functionReturnParameters": 566,
+                  "id": 570,
+                  "nodeType": "Return",
+                  "src": "887:26:4"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 572,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "available",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 563,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 562,
+                  "name": "_material",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 572,
+                  "src": "827:23:4",
+                  "stateVariable": false,
+                  "storageLocation": "memory",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_string_memory_ptr",
+                    "typeString": "string"
+                  },
+                  "typeName": {
+                    "id": 561,
+                    "name": "string",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "827:6:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_string_storage_ptr",
+                      "typeString": "string"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "826:25:4"
+            },
+            "returnParameters": {
+              "id": 566,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 565,
+                  "name": "",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 572,
+                  "src": "873:3:4",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_int256",
+                    "typeString": "int256"
+                  },
+                  "typeName": {
+                    "id": 564,
+                    "name": "int",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "873:3:4",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_int256",
+                      "typeString": "int256"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "872:5:4"
+            },
+            "scope": 573,
+            "src": "808:112:4",
+            "stateMutability": "view",
+            "superFunction": null,
+            "visibility": "public"
+          }
+        ],
+        "scope": 574,
+        "src": "91:839:4"
+      }
+    ],
+    "src": "32:901:4"
+  },
+  "legacyAST": {
+    "attributes": {
+      "absolutePath": "project:/contracts/Manufacturer.sol",
+      "exportedSymbols": {
+        "Manufacturer": [
+          573
+        ]
+      }
+    },
+    "children": [
+      {
+        "attributes": {
+          "literals": [
+            "solidity",
+            "^",
+            "0.5",
+            ".0"
+          ]
+        },
+        "id": 503,
+        "name": "PragmaDirective",
+        "src": "32:23:4"
+      },
+      {
+        "attributes": {
+          "literals": [
+            "experimental",
+            "ABIEncoderV2"
+          ]
+        },
+        "id": 504,
+        "name": "PragmaDirective",
+        "src": "56:33:4"
+      },
+      {
+        "attributes": {
+          "baseContracts": [
+            null
+          ],
+          "contractDependencies": [
+            null
+          ],
+          "contractKind": "contract",
+          "documentation": null,
+          "fullyImplemented": true,
+          "linearizedBaseContracts": [
+            573
+          ],
+          "name": "Manufacturer",
+          "scope": 574
+        },
+        "children": [
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": true,
+              "kind": "constructor",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 573,
+              "stateMutability": "payable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 505,
+                "name": "ParameterList",
+                "src": "130:2:4"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 506,
+                "name": "ParameterList",
+                "src": "147:0:4"
+              },
+              {
+                "attributes": {
+                  "statements": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 507,
+                "name": "Block",
+                "src": "147:2:4"
+              }
+            ],
+            "id": 508,
+            "name": "FunctionDefinition",
+            "src": "119:30:4"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "fallback",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 573,
+              "stateMutability": "payable",
+              "superFunction": null,
+              "visibility": "external"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 509,
+                "name": "ParameterList",
+                "src": "200:2:4"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 510,
+                "name": "ParameterList",
+                "src": "219:0:4"
+              },
+              {
+                "attributes": {
+                  "statements": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 511,
+                "name": "Block",
+                "src": "219:2:4"
+              }
+            ],
+            "id": 512,
+            "name": "FunctionDefinition",
+            "src": "192:29:4"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "getAddress",
+              "scope": 573,
+              "stateMutability": "view",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 513,
+                "name": "ParameterList",
+                "src": "246:2:4"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "",
+                      "scope": 522,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "address",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "address",
+                          "stateMutability": "nonpayable",
+                          "type": "address"
+                        },
+                        "id": 514,
+                        "name": "ElementaryTypeName",
+                        "src": "271:7:4"
+                      }
+                    ],
+                    "id": 515,
+                    "name": "VariableDeclaration",
+                    "src": "271:7:4"
+                  }
+                ],
+                "id": 516,
+                "name": "ParameterList",
+                "src": "270:9:4"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "functionReturnParameters": 516
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "isStructConstructorCall": false,
+                          "lValueRequested": false,
+                          "names": [
+                            null
+                          ],
+                          "type": "address payable",
+                          "type_conversion": true
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": [
+                                {
+                                  "typeIdentifier": "t_contract$_Manufacturer_$573",
+                                  "typeString": "contract Manufacturer"
+                                }
+                              ],
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": true,
+                              "lValueRequested": false,
+                              "type": "type(address)",
+                              "value": "address"
+                            },
+                            "id": 517,
+                            "name": "ElementaryTypeNameExpression",
+                            "src": "296:7:4"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 1003,
+                              "type": "contract Manufacturer",
+                              "value": "this"
+                            },
+                            "id": 518,
+                            "name": "Identifier",
+                            "src": "304:4:4"
+                          }
+                        ],
+                        "id": 519,
+                        "name": "FunctionCall",
+                        "src": "296:13:4"
+                      }
+                    ],
+                    "id": 520,
+                    "name": "Return",
+                    "src": "289:20:4"
+                  }
+                ],
+                "id": 521,
+                "name": "Block",
+                "src": "279:37:4"
+              }
+            ],
+            "id": 522,
+            "name": "FunctionDefinition",
+            "src": "227:89:4"
+          },
+          {
+            "attributes": {
+              "constant": false,
+              "name": "material",
+              "scope": 573,
+              "stateVariable": true,
+              "storageLocation": "default",
+              "type": "mapping(string => int256)",
+              "value": null,
+              "visibility": "internal"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "type": "mapping(string => int256)"
+                },
+                "children": [
+                  {
+                    "attributes": {
+                      "name": "string",
+                      "type": "string"
+                    },
+                    "id": 523,
+                    "name": "ElementaryTypeName",
+                    "src": "330:6:4"
+                  },
+                  {
+                    "attributes": {
+                      "name": "int",
+                      "type": "int256"
+                    },
+                    "id": 524,
+                    "name": "ElementaryTypeName",
+                    "src": "338:3:4"
+                  }
+                ],
+                "id": 525,
+                "name": "Mapping",
+                "src": "322:20:4"
+              }
+            ],
+            "id": 526,
+            "name": "VariableDeclaration",
+            "src": "322:28:4"
+          },
+          {
+            "attributes": {
+              "constant": false,
+              "name": "SIZE",
+              "scope": 573,
+              "stateVariable": true,
+              "storageLocation": "default",
+              "type": "int256",
+              "visibility": "internal"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "name": "int",
+                  "type": "int256"
+                },
+                "id": 527,
+                "name": "ElementaryTypeName",
+                "src": "356:3:4"
+              },
+              {
+                "attributes": {
+                  "argumentTypes": null,
+                  "hexvalue": "30",
+                  "isConstant": false,
+                  "isLValue": false,
+                  "isPure": true,
+                  "lValueRequested": false,
+                  "subdenomination": null,
+                  "token": "number",
+                  "type": "int_const 0",
+                  "value": "0"
+                },
+                "id": 528,
+                "name": "Literal",
+                "src": "367:1:4"
+              }
+            ],
+            "id": 529,
+            "name": "VariableDeclaration",
+            "src": "356:12:4"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "produce",
+              "scope": 573,
+              "stateMutability": "nonpayable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_material",
+                      "scope": 546,
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "type": "string",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "string",
+                          "type": "string"
+                        },
+                        "id": 530,
+                        "name": "ElementaryTypeName",
+                        "src": "464:6:4"
+                      }
+                    ],
+                    "id": 531,
+                    "name": "VariableDeclaration",
+                    "src": "464:23:4"
+                  },
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_capacity",
+                      "scope": 546,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "int256",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "int",
+                          "type": "int256"
+                        },
+                        "id": 532,
+                        "name": "ElementaryTypeName",
+                        "src": "489:3:4"
+                      }
+                    ],
+                    "id": 533,
+                    "name": "VariableDeclaration",
+                    "src": "489:13:4"
+                  }
+                ],
+                "id": 534,
+                "name": "ParameterList",
+                "src": "463:40:4"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 535,
+                "name": "ParameterList",
+                "src": "510:0:4"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "operator": "+=",
+                          "type": "int256"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "isConstant": false,
+                              "isLValue": true,
+                              "isPure": false,
+                              "lValueRequested": true,
+                              "type": "int256"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 526,
+                                  "type": "mapping(string memory => int256)",
+                                  "value": "material"
+                                },
+                                "id": 536,
+                                "name": "Identifier",
+                                "src": "520:8:4"
+                              },
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 531,
+                                  "type": "string memory",
+                                  "value": "_material"
+                                },
+                                "id": 537,
+                                "name": "Identifier",
+                                "src": "529:9:4"
+                              }
+                            ],
+                            "id": 538,
+                            "name": "IndexAccess",
+                            "src": "520:19:4"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 533,
+                              "type": "int256",
+                              "value": "_capacity"
+                            },
+                            "id": 539,
+                            "name": "Identifier",
+                            "src": "545:9:4"
+                          }
+                        ],
+                        "id": 540,
+                        "name": "Assignment",
+                        "src": "520:34:4"
+                      }
+                    ],
+                    "id": 541,
+                    "name": "ExpressionStatement",
+                    "src": "520:34:4"
+                  },
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "operator": "++",
+                          "prefix": false,
+                          "type": "int256"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 529,
+                              "type": "int256",
+                              "value": "SIZE"
+                            },
+                            "id": 542,
+                            "name": "Identifier",
+                            "src": "564:4:4"
+                          }
+                        ],
+                        "id": 543,
+                        "name": "UnaryOperation",
+                        "src": "564:6:4"
+                      }
+                    ],
+                    "id": 544,
+                    "name": "ExpressionStatement",
+                    "src": "564:6:4"
+                  }
+                ],
+                "id": 545,
+                "name": "Block",
+                "src": "510:67:4"
+              }
+            ],
+            "id": 546,
+            "name": "FunctionDefinition",
+            "src": "447:130:4"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "sell",
+              "scope": 573,
+              "stateMutability": "nonpayable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_material",
+                      "scope": 560,
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "type": "string",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "string",
+                          "type": "string"
+                        },
+                        "id": 547,
+                        "name": "ElementaryTypeName",
+                        "src": "649:6:4"
+                      }
+                    ],
+                    "id": 548,
+                    "name": "VariableDeclaration",
+                    "src": "649:23:4"
+                  },
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_capacity",
+                      "scope": 560,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "int256",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "int",
+                          "type": "int256"
+                        },
+                        "id": 549,
+                        "name": "ElementaryTypeName",
+                        "src": "674:3:4"
+                      }
+                    ],
+                    "id": 550,
+                    "name": "VariableDeclaration",
+                    "src": "674:13:4"
+                  }
+                ],
+                "id": 551,
+                "name": "ParameterList",
+                "src": "648:40:4"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 552,
+                "name": "ParameterList",
+                "src": "696:0:4"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "operator": "-=",
+                          "type": "int256"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "isConstant": false,
+                              "isLValue": true,
+                              "isPure": false,
+                              "lValueRequested": true,
+                              "type": "int256"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 526,
+                                  "type": "mapping(string memory => int256)",
+                                  "value": "material"
+                                },
+                                "id": 553,
+                                "name": "Identifier",
+                                "src": "706:8:4"
+                              },
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 548,
+                                  "type": "string memory",
+                                  "value": "_material"
+                                },
+                                "id": 554,
+                                "name": "Identifier",
+                                "src": "715:9:4"
+                              }
+                            ],
+                            "id": 555,
+                            "name": "IndexAccess",
+                            "src": "706:19:4"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 550,
+                              "type": "int256",
+                              "value": "_capacity"
+                            },
+                            "id": 556,
+                            "name": "Identifier",
+                            "src": "729:9:4"
+                          }
+                        ],
+                        "id": 557,
+                        "name": "Assignment",
+                        "src": "706:32:4"
+                      }
+                    ],
+                    "id": 558,
+                    "name": "ExpressionStatement",
+                    "src": "706:32:4"
+                  }
+                ],
+                "id": 559,
+                "name": "Block",
+                "src": "696:49:4"
+              }
+            ],
+            "id": 560,
+            "name": "FunctionDefinition",
+            "src": "635:110:4"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "available",
+              "scope": 573,
+              "stateMutability": "view",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "_material",
+                      "scope": 572,
+                      "stateVariable": false,
+                      "storageLocation": "memory",
+                      "type": "string",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "string",
+                          "type": "string"
+                        },
+                        "id": 561,
+                        "name": "ElementaryTypeName",
+                        "src": "827:6:4"
+                      }
+                    ],
+                    "id": 562,
+                    "name": "VariableDeclaration",
+                    "src": "827:23:4"
+                  }
+                ],
+                "id": 563,
+                "name": "ParameterList",
+                "src": "826:25:4"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "",
+                      "scope": 572,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "int256",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "int",
+                          "type": "int256"
+                        },
+                        "id": 564,
+                        "name": "ElementaryTypeName",
+                        "src": "873:3:4"
+                      }
+                    ],
+                    "id": 565,
+                    "name": "VariableDeclaration",
+                    "src": "873:3:4"
+                  }
+                ],
+                "id": 566,
+                "name": "ParameterList",
+                "src": "872:5:4"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "functionReturnParameters": 566
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": true,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "type": "int256"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 526,
+                              "type": "mapping(string memory => int256)",
+                              "value": "material"
+                            },
+                            "id": 567,
+                            "name": "Identifier",
+                            "src": "894:8:4"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 562,
+                              "type": "string memory",
+                              "value": "_material"
+                            },
+                            "id": 568,
+                            "name": "Identifier",
+                            "src": "903:9:4"
+                          }
+                        ],
+                        "id": 569,
+                        "name": "IndexAccess",
+                        "src": "894:19:4"
+                      }
+                    ],
+                    "id": 570,
+                    "name": "Return",
+                    "src": "887:26:4"
+                  }
+                ],
+                "id": 571,
+                "name": "Block",
+                "src": "877:43:4"
+              }
+            ],
+            "id": 572,
+            "name": "FunctionDefinition",
+            "src": "808:112:4"
+          }
+        ],
+        "id": 573,
+        "name": "ContractDefinition",
+        "src": "91:839:4"
+      }
+    ],
+    "id": 574,
+    "name": "SourceUnit",
+    "src": "32:901:4"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.5.16+commit.9c3226ce.Emscripten.clang"
+  },
+  "networks": {
+    "5777": {
+      "events": {},
+      "links": {},
+      "address": "0x9dc9246574bff582005306Ff6A12C07dB9358CC9",
+      "transactionHash": "0x2f7e9aec902aaec4af2452b298e342926731407e3af294231d2476cdcd72ce5c"
+    }
+  },
+  "schemaVersion": "3.4.16",
+  "updatedAt": "2026-04-21T09:31:47.784Z",
+  "networkType": "ethereum",
+  "devdoc": {
+    "methods": {}
+  },
+  "userdoc": {
+    "methods": {}
+  }
+}
