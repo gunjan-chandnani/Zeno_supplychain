@@ -10,9 +10,6 @@ Throughout the project, our team has reviewed existing digital solutions for sup
 
 However, We still face challenges in linking digital and physical systems, ensuring control, security, and privacy, and cultural adoption. Project Zeno serves as a generic framework that can be adapted to address specific issues in any domain.
 
-Github repository : [https://github.com/Prathamesh111-netizen/ZENO](url)
-
-Youtube Demo : [https://youtu.be/xkflRKNt940](url)
 
 
 [![image](https://user-images.githubusercontent.com/79742694/182610846-72a40c41-2c62-44a9-9c5b-5a18a1949a43.png)](https://youtu.be/xkflRKNt940?t=12)
